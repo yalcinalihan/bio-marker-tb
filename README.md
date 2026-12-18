@@ -12,6 +12,16 @@ Four prospective cohorts: ACS (GSE79362), GC6-74 (GSE94438), Leicester (GSE10799
 
 The preliminary Colab run generated 884 eligible samples (194 progressor and 690 non-progressor samples), from 580 participant identifiers, with 12,920 shared Entrez Gene IDs. Raw inputs and full clinical metadata remain outside Git. The benchmark export in `data/processed/` contains normalized expression matrices and minimal metadata (sample_id, participant_id, label, cohort).
 
+## Use the committed processed benchmark
+
+After cloning, run:
+
+```bash
+python datasets/materialize_processed.py
+```
+
+The three larger gzip matrices are stored as binary parts to accommodate the upload transport limit. The script restores the exact original gzip bytes and validates all four matrices against the SHA-256 manifest. Brazil is stored as a single gzip. Use `data/processed/<cohort>/expression.csv.gz` and `metadata.csv` for evaluation.
+
 ## Reproduce preprocessing
 
 The observed Colab environment was Python 3.13.18, pandas 2.2.3, NumPy 2.4.6, and openpyxl 3.1.5. The Conda specification records these versions; solving that environment has not yet been tested.

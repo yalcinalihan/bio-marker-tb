@@ -1,0 +1,38 @@
+{
+  "acs": {
+    "filename": "expression.csv.gz",
+    "bytes": 17085604,
+    "sha256": "b9a8c3670aae4a112b839a47265a9fedcd0e56d89584d49772a31d7daa28109f",
+    "parts": [
+      "expression.csv.gz.part-00",
+      "expression.csv.gz.part-01",
+      "expression.csv.gz.part-02"
+    ]
+  },
+  "gc6_74": {
+    "filename": "expression.csv.gz",
+    "bytes": 32320658,
+    "sha256": "9b2f0e1f774d0bc4aae770d67d63cd7a9cd3c5f6015df8913f102e0196d55f41",
+    "parts": [
+      "expression.csv.gz.part-00",
+      "expression.csv.gz.part-01",
+      "expression.csv.gz.part-02",
+      "expression.csv.gz.part-03"
+    ]
+  },
+  "leicester": {
+    "filename": "expression.csv.gz",
+    "bytes": 13285449,
+    "sha256": "142b4db535ef3d7b11665a9b006e2db86ff52e5cf8debda22a52fd66a1391f58",
+    "parts": [
+      "expression.csv.gz.part-00",
+      "expression.csv.gz.part-01"
+    ]
+  },
+  "brazil": {
+    "filename": "expression.csv.gz",
+    "bytes": 2243921,
+    "sha256": "3bf76905d9cd51b9a233c73b08ce4771380c9578ce21ccbb8da7b72bd2ac9852",
+    "parts": []
+  }
+}

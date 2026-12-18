@@ -8,3 +8,8 @@ __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
 .venv/
+# Byte-identical reconstructed copies (tracked as binary parts).
+data/processed/acs/expression.csv.gz
+data/processed/gc6_74/expression.csv.gz
+data/processed/leicester/expression.csv.gz
+data/processed/**/expression.csv.gz.tmp
