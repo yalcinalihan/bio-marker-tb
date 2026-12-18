@@ -1,9 +1,36 @@
-## Introduction
+# TB biomarker benchmark
 
-## Repo
+Systematic comparison of transcriptomic biomarker discovery methods for prospective prediction of progression to active tuberculosis.
 
-### Models
+## Methods
 
-### Datasets
+The planned methods are limma, LASSO, elastic net, mRMR, Boruta, and random forest importance. Model directories are retained under `models/`. No comparative model-performance results are reported yet.
 
-## References
+## Data and preprocessing
+
+Four prospective cohorts: ACS (GSE79362), GC6-74 (GSE94438), Leicester (GSE107993 and GSE107994), and Brazil (GSE112104). See [datasets/datasets.md](datasets/datasets.md) for data sources, eligibility, gene harmonization, and limitations.
+
+The preliminary Colab run generated 884 eligible samples (194 progressor and 690 non-progressor samples), from 580 participant identifiers, with 12,920 shared Entrez Gene IDs. Raw inputs and full clinical metadata remain outside Git. The benchmark export in `data/processed/` contains normalized expression matrices and minimal metadata (sample_id, participant_id, label, cohort).
+
+## Reproduce preprocessing
+
+The observed Colab environment was Python 3.13.18, pandas 2.2.3, NumPy 2.4.6, and openpyxl 3.1.5. The Conda specification records these versions; solving that environment has not yet been tested.
+
+```bash
+conda env create -f environment.yml
+conda activate tb-biomarker-benchmark
+python datasets/download_data.py --output-dir data/raw
+python datasets/preprocess.py --input-dir data/raw --output-dir data/processed_local
+python datasets/export_public.py --input-dir data/processed_local --output-dir data/processed
+```
+
+Alternatively, see [the Colab runner](notebooks/01_Preprocessing.ipynb). Files downloaded from changing sources must match the input SHA-256 manifest or the downloader stops. Preserve the verified raw files for exact reproducibility.
+
+- [Preprocessing audit](results/preprocessing_audit.json): aggregate results and checksums from the team's Colab run.
+- [Common gene IDs](datasets/common_genes.txt): exact feature universe from that run.
+
+The next steps are participant-grouped validation splits, training-only feature selection and scaling, evaluation, biological validation, and statistical comparisons. The results are provisional and not clinical predictions.
+
+## License
+
+A permissive software license must be agreed by the project contributors before the final release. Original datasets retain their respective source terms; see [dataset provenance and use](datasets/datasets.md). No new license over the underlying datasets is asserted.

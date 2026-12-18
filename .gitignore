@@ -1,0 +1,10 @@
+# Raw data and complete local preprocessing outputs; never commit these.
+data/raw/
+data/processed_local/
+data/processed/**/sample_audit.csv
+*.xlsx
+.env
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/

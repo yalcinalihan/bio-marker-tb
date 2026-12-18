@@ -1,0 +1,8 @@
+name: tb-biomarker-benchmark
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13.18
+  - pandas=2.2.3
+  - numpy=2.4.6
+  - openpyxl=3.1.5
