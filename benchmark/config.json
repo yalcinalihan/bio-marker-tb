@@ -1,0 +1,28 @@
+{
+  "data_commit": "1210c8d152c853bcf2386917fd21b48259005cb5",
+  "cohorts": [
+    "acs",
+    "gc6_74",
+    "leicester",
+    "brazil"
+  ],
+  "seed": 42,
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "primary_unit": "participant",
+  "primary_metric": "auroc",
+  "secondary_metrics": [
+    "auprc_ap",
+    "sensitivity",
+    "specificity"
+  ],
+  "participant_aggregation": "mean_probability",
+  "threshold_policy": "0.5 for probabilities; optional training-only tuned threshold reported separately",
+  "methods": [
+    "lasso",
+    "elastic_net",
+    "limma",
+    "random_forest_importance"
+  ],
+  "status": "initial_within_cohort_protocol"
+}
