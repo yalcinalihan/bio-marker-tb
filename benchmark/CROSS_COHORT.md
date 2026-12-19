@@ -1,0 +1,11 @@
+# Directed cross-cohort validation (glmnet selectors)
+
+A separate experiment from within-cohort nested CV. For every source cohort, tune LASSO/Elastic Net panel and common ridge classifier on five participant-stratified source-only CV folds (seed 42), refit once using all source data, and evaluate the frozen model on the other three cohorts independently. This yields 12 ordered source-target pairs x 2 methods x 4 panel sizes (5, 10, 20, 50) = 96 planned configurations. Report all prespecified k; do not select a winning k or source using target data.
+
+The selector uses the same nonzero-path policy as MATCHED_PANEL.md. Inner source CV maximizes pooled participant AUROC, ties favor smaller C then larger alpha. Zero-padding is prohibited; infeasible source tuning/refits are explicit missing results. A source model is shared across its three targets. Ridge standardization is exclusively source-fitted; no target recalibration, expression-distribution adjustment, batch correction or target labels during selection/fitting. Gene columns are matched by identifier. Participant prediction = mean visit probability; report AUROC, AP, sensitivity/specificity at 0.5 and sample-level metrics separately. Output also includes aggregate probability ranges to diagnose transfer shifts, not patient-level predictions.
+
+Limitations: shared gene universe was intersected across the four cohorts by identifier availability; this is a fixed-universe retrospective experiment, not a prospective locked clinical signature. Cohorts differ in recruitment, specimen composition, measurement and normalization (Brazil source-normalized counts versus log2 CPM); prediction horizons and controls are not fully harmonized. No claim of fully independent individuals solely on non-overlapping study IDs. External AUROC may not reflect calibration; small cohorts are uncertain. A proof-of-concept transfer benchmark, not evidence of clinical validity.
+
+Run from repository root after data materialization and installing pinned Python dependencies and R glmnet:
+`python models/glmnet/run_cross_cohort.py --output results/cross_cohort`
+Optional `--sources acs` or `--method lasso`. No new data or patient-level prediction exports.
