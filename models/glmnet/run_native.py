@@ -65,9 +65,14 @@ def run_cohort(cohort, method):
              "defined_jaccard_pairs":len(valid),"runtime_seconds":round(time.monotonic()-started,2)}
     return result,gene_rows
 
-def main():
+def main(fixed_method=None):
     p=argparse.ArgumentParser()
-    p.add_argument("--method",choices=["lasso","elastic_net"],required=True)
+    if fixed_method is None:
+        p.add_argument("--method",choices=["lasso","elastic_net"],required=True)
+    elif fixed_method in ("lasso", "elastic_net"):
+        p.set_defaults(method=fixed_method)
+    else:
+        raise ValueError(f"Unsupported method: {fixed_method}")
     p.add_argument("--cohorts",nargs="+",choices=list(COHORTS),default=list(COHORTS))
     p.add_argument("--output",type=Path,required=True)
     args=p.parse_args()

@@ -3,7 +3,9 @@ This evaluates native sparse binomial logistic glmnet (LASSO or elastic net), no
 
 Run after materializing matrices and installing benchmark requirements and R glmnet:
 ```bash
-python models/glmnet/run_native.py --method lasso --output results/native
-python models/glmnet/run_native.py --method elastic_net --output results/native
+python models/lasso/lasso.py --output results/native
+python models/elastic-net/elastic_net.py --output results/native
 ```
+The two method-specific Python entry points lock the method and share the same runner and R fitter. The original `run_native.py --method ...` interface remains supported for notebook reproducibility.
+
 The outputs contain aggregate metrics and training-fold gene coefficients, not patient-level predictions. Report pooled out-of-fold and per-fold participant-level metrics; sample metrics are secondary. A zero-gene model can occur; empty/empty Jaccard is undefined. No external validation or clinical prediction claims. A common downstream classifier and matched panel sizes are still needed for a fair comparison against limma and random forest rankings.
