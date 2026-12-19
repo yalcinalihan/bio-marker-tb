@@ -17,4 +17,4 @@ Optional: `--targets brazil` or `--method lasso`. Outputs are aggregate metrics 
 python -m unittest discover -s tests -p test_loco.py
 ```
 
-The protocol is implemented but real-cohort results must be verified before drawing conclusions. Limma and random forest integration and confidence intervals remain pending.
+The protocol was implemented and the real-data glmnet evaluation completed in Colab. Aggregate outputs are retained separately from this source commit. Statistical uncertainty and calibration limitations must be assessed before drawing conclusions. Limma and random forest integration and confidence intervals remain pending.
