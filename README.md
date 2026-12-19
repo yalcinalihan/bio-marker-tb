@@ -39,7 +39,7 @@ Alternatively, see [the Colab runner](notebooks/01_Preprocessing.ipynb). Files d
 - [Preprocessing audit](results/preprocessing_audit.json): aggregate results and checksums from the team's Colab run.
 - [Common gene IDs](datasets/common_genes.txt): exact feature universe from that run.
 
-The initial coursework focuses on four methods: LASSO, elastic net, limma and random forest importance. The [shared evaluation protocol](benchmark/README.md), participant-stratified nested validation splits and metric utilities are implemented. See [the split validation report](results/benchmark_validation.json) (infrastructure checks only). Native glmnet results and the matched-panel, directed-transfer and gene-stability evaluation code are available; integration of limma and random forest, pooled leave-one-cohort-out validation, uncertainty estimates and biological validation remain pending. The results are provisional and not clinical predictions.
+The initial coursework focuses on four methods: LASSO, elastic net, limma and random forest importance. The [shared evaluation protocol](benchmark/README.md), participant-stratified nested validation splits and metric utilities are implemented. See [the split validation report](results/benchmark_validation.json) (infrastructure checks only). Native glmnet results and the matched-panel, directed-transfer, gene-stability, and [pooled leave-one-cohort-out](benchmark/LOCO.md) evaluation code are available. Pooled LOCO was run for both glmnet methods; integration of limma and random forest, uncertainty estimates and biological validation remain pending. The results are provisional and not clinical predictions.
 
 ## License
 
