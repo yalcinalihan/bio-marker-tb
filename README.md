@@ -39,7 +39,7 @@ Alternatively, see [the Colab runner](notebooks/01_Preprocessing.ipynb). Files d
 - [Preprocessing audit](results/preprocessing_audit.json): aggregate results and checksums from the team's Colab run.
 - [Common gene IDs](datasets/common_genes.txt): exact feature universe from that run.
 
-The next steps are participant-grouped validation splits, training-only feature selection and scaling, evaluation, biological validation, and statistical comparisons. The results are provisional and not clinical predictions.
+The initial coursework focuses on four methods: LASSO, elastic net, limma and random forest importance. The [shared evaluation protocol](benchmark/README.md), participant-stratified nested validation splits and metric utilities are implemented. See [the split validation report](results/benchmark_validation.json) (infrastructure checks only). The next steps are model implementations, training-only feature selection and scaling, model evaluation, biological validation, and statistical comparisons. The results are provisional and not clinical predictions.
 
 ## License
 

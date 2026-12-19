@@ -1,0 +1,184 @@
+{
+  "protocol_commit": "7d10e77c32a47913d373c90abc6e965c1d1fdc5e",
+  "environment": {
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.6.1"
+  },
+  "status": "all nested split and metric checks passed; no models fitted",
+  "cohorts": {
+    "acs": {
+      "samples": 232,
+      "genes": 12920,
+      "participants": 107,
+      "outer_folds": [
+        {
+          "fold": 0,
+          "test_samples": 42,
+          "test_participants": 22,
+          "test_positive_participants": 7,
+          "test_negative_participants": 15
+        },
+        {
+          "fold": 1,
+          "test_samples": 55,
+          "test_participants": 22,
+          "test_positive_participants": 7,
+          "test_negative_participants": 15
+        },
+        {
+          "fold": 2,
+          "test_samples": 44,
+          "test_participants": 21,
+          "test_positive_participants": 7,
+          "test_negative_participants": 14
+        },
+        {
+          "fold": 3,
+          "test_samples": 50,
+          "test_participants": 21,
+          "test_positive_participants": 6,
+          "test_negative_participants": 15
+        },
+        {
+          "fold": 4,
+          "test_samples": 41,
+          "test_participants": 21,
+          "test_positive_participants": 6,
+          "test_negative_participants": 15
+        }
+      ],
+      "split_sha256": "31324c269d93976d62f342679082058e8a6e5085e22d5bc14fe31f5bb51cabd5"
+    },
+    "gc6_74": {
+      "samples": 412,
+      "genes": 12920,
+      "participants": 334,
+      "outer_folds": [
+        {
+          "fold": 0,
+          "test_samples": 86,
+          "test_participants": 67,
+          "test_positive_participants": 15,
+          "test_negative_participants": 52
+        },
+        {
+          "fold": 1,
+          "test_samples": 81,
+          "test_participants": 67,
+          "test_positive_participants": 15,
+          "test_negative_participants": 52
+        },
+        {
+          "fold": 2,
+          "test_samples": 87,
+          "test_participants": 67,
+          "test_positive_participants": 15,
+          "test_negative_participants": 52
+        },
+        {
+          "fold": 3,
+          "test_samples": 79,
+          "test_participants": 67,
+          "test_positive_participants": 15,
+          "test_negative_participants": 52
+        },
+        {
+          "fold": 4,
+          "test_samples": 79,
+          "test_participants": 66,
+          "test_positive_participants": 15,
+          "test_negative_participants": 51
+        }
+      ],
+      "split_sha256": "0399d67112553d6a48c0918b4f5cd5987cbfa161745946fdf84b398e8efa536b"
+    },
+    "leicester": {
+      "samples": 203,
+      "genes": 12920,
+      "participants": 102,
+      "outer_folds": [
+        {
+          "fold": 0,
+          "test_samples": 37,
+          "test_participants": 21,
+          "test_positive_participants": 2,
+          "test_negative_participants": 19
+        },
+        {
+          "fold": 1,
+          "test_samples": 42,
+          "test_participants": 21,
+          "test_positive_participants": 2,
+          "test_negative_participants": 19
+        },
+        {
+          "fold": 2,
+          "test_samples": 48,
+          "test_participants": 20,
+          "test_positive_participants": 2,
+          "test_negative_participants": 18
+        },
+        {
+          "fold": 3,
+          "test_samples": 41,
+          "test_participants": 20,
+          "test_positive_participants": 2,
+          "test_negative_participants": 18
+        },
+        {
+          "fold": 4,
+          "test_samples": 35,
+          "test_participants": 20,
+          "test_positive_participants": 1,
+          "test_negative_participants": 19
+        }
+      ],
+      "split_sha256": "145c03063da9c03e5e01ddce39cb82244ce19bbd882b90f3c2a8d38bc591b00b"
+    },
+    "brazil": {
+      "samples": 37,
+      "genes": 12920,
+      "participants": 37,
+      "outer_folds": [
+        {
+          "fold": 0,
+          "test_samples": 8,
+          "test_participants": 8,
+          "test_positive_participants": 3,
+          "test_negative_participants": 5
+        },
+        {
+          "fold": 1,
+          "test_samples": 8,
+          "test_participants": 8,
+          "test_positive_participants": 4,
+          "test_negative_participants": 4
+        },
+        {
+          "fold": 2,
+          "test_samples": 7,
+          "test_participants": 7,
+          "test_positive_participants": 3,
+          "test_negative_participants": 4
+        },
+        {
+          "fold": 3,
+          "test_samples": 7,
+          "test_participants": 7,
+          "test_positive_participants": 3,
+          "test_negative_participants": 4
+        },
+        {
+          "fold": 4,
+          "test_samples": 7,
+          "test_participants": 7,
+          "test_positive_participants": 3,
+          "test_negative_participants": 4
+        }
+      ],
+      "split_sha256": "e6946ca0b88c53700c0225be34a7daf31f898865431f55b97703d8b408c05736"
+    }
+  }
+}
