@@ -51,6 +51,14 @@ python run_benchmark.py --output results_reproduction_check --validate-only
 python run_benchmark.py --output results_reproduction
 ```
 
+To summarize existing aggregate result files without rerunning models:
+
+```bash
+python -m benchmark.compare_results --results results --output comparison_existing
+```
+
+The comparison includes a complete status grid, paired cohort/panel AUROC tables, and equal-cohort means only on complete configurations shared by all four methods. Native glmnet scores are excluded from that comparison.
+
 The runner records the actual software versions and git commit in environment.json, and stops on a failed stage. It does not overwrite an existing nonempty result directory. It also computes the existing glmnet stability analysis; full four-method statistical/stability synthesis remains a separate pending step.
 
 ## Evaluation and current status
