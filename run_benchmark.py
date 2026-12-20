@@ -53,6 +53,7 @@ def main():
     run(py, "-m", "benchmark.gene_stability", "--native", out / "native",
         "--matched", out / "matched", "--cross", out / "cross_cohort",
         "--gene-universe", ROOT / "datasets/common_genes.txt", "--output", out / "stability_glmnet")
+    run(py, "-m", "benchmark.compare_results", "--results", out, "--output", out / "comparison")
     print("Aggregate benchmark run complete:", out)
 
 if __name__ == "__main__":
