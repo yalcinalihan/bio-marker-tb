@@ -1,7 +1,7 @@
 # Week 11 progress report — working draft
 
 ## 1. Methods
-See [Methods draft](Methods_Draft.md) for cohort eligibility, preprocessing, data sources, four methods, evaluation protocols, metrics and the proposed statistical analysis. The exact limma runtime version and a clean-environment end-to-end reproduction must still be confirmed before finalizing the Methods section. The planned statistical tests have not yet been executed.
+See [Methods draft](Methods_Draft.md) for cohort eligibility, preprocessing, data sources, four methods, evaluation protocols, metrics and the proposed statistical analysis. The exact limma runtime version and a clean-environment end-to-end reproduction must still be confirmed before finalizing the Methods section. The paired within-cohort statistical tests have been executed on all feasible configurations; cross-cohort and LOCO inference remain descriptive.
 
 ## 2. Execution status
 Every cohort was evaluated using LASSO, elastic net, limma and random forest. Each cell below reports successful configurations out of 20 attempted per method/target cohort (4 within-cohort matched-panel configurations, 12 directed cross-cohort configurations with the cohort as test target, and 4 leave-one-cohort-out configurations). Native glmnet runs are additional to these matched-panel counts.
@@ -26,13 +26,13 @@ Participant-level AUROC for leave-one-cohort-out (LOCO) evaluation using a fixed
 | Brazil | 0.830 | 0.949 | 0.952 | 0.940 |
 | Unweighted macro-average | 0.807 | 0.854 | 0.857 | 0.825 |
 
-At this panel size, limma and elastic net have similar macro-average AUROCs. The GC6-74 cohort has comparatively lower AUROC for every method, suggesting a need to investigate differences in cohort composition, time-to-diagnosis and expression platform. The unexpected LASSO panel infeasibility is relevant to robustness; it is reported separately rather than treated as zero AUROC. These are preliminary descriptive comparisons, not statistically confirmed rankings. Other panel sizes and evaluation protocols may show different patterns.
+At this panel size, limma and elastic net have similar macro-average AUROCs. The GC6-74 cohort has comparatively lower AUROC for every method, suggesting a need to investigate differences in cohort composition, time-to-diagnosis and expression platform. The unexpected LASSO panel infeasibility is relevant to robustness; it is reported separately rather than treated as zero AUROC. These LOCO comparisons remain preliminary descriptive comparisons, not statistically confirmed rankings. Other panel sizes and evaluation protocols may show different patterns.
 
 ## 4. Proposed revised timeline (confirm with both group members)
 | Week | İrem | Alihan |
 |---|---|---|
 | 11 | Verify LASSO/elastic net results across ACS, GC6-74, Leicester and Brazil; document glmnet versions and settings; assemble execution and preliminary comparison tables. | Verify limma/random forest outputs across ACS, GC6-74, Leicester and Brazil; record exact runtime versions/settings; invite instructor alicakmak as collaborator. |
-| 12 | Implement paired participant-level resampling and confidence intervals on common feasible panels in all four cohorts; investigate LASSO infeasible panels. | Export matched participant-level predictions in a controlled analysis environment for all four cohorts; extend stability analyses to limma/random forest; test clean environment install and end-to-end reproduction. |
+| 12 | Review completed paired participant-level resampling and confidence intervals in all four cohorts; investigate LASSO infeasible panels. | Verify scoring-run R/limma versions; review completed four-method stability analyses; test clean environment install and end-to-end reproduction. |
 | 13 | Finalize statistical comparison, Results and Discussion; verify tables and figures against actual runs. | Finalize scoring Methods, stability and reproducibility documentation; reproduce selected result from a clean checkout. Both: review complete manuscript and public repository before submission. |
 
 ## 5. Public repository
@@ -45,3 +45,6 @@ The glmnet matched, cross-cohort, LOCO and stability artifacts were generated in
 
 ## Additional preliminary stability analysis
 The mean pairwise Jaccard similarity across five outer folds was calculated for all four methods, averaging only over cohorts with complete results for all four methods at each panel size. At k=10 (all four cohorts), LASSO = 0.161, elastic net = 0.261, limma = 0.369 and random forest = 0.153. The higher limma stability is descriptive; the result does not establish biological validity or statistically significant superiority. At k=20 and 50, only two and one cohorts respectively support a complete four-method comparison, so these macro averages should not be compared directly across panel sizes.
+
+## Additional preliminary statistical inference
+All 59 feasible within-cohort matched-panel configurations were reconstructed from their recorded outer-fold panels and ridge C; the fold and pooled participant/sample metrics agreed with the original run to absolute tolerance 1e-10. Five LASSO configurations remained infeasible. We obtained 81 feasible pairwise AUROC permutation tests (10,000 replicates), with nine nominal p-values below 0.05 and no Holm-adjusted p-values below 0.05. The smallest nominal p-value was 0.007499 (ACS, k=20, elastic net versus limma; Holm-adjusted p=0.607439). The absence of adjusted significance does not establish equivalence or absence of clinically relevant differences. Stratified paired bootstrap confidence intervals (2,000 replicates) are conditional on the fitted validation models. All statistics were generated from code commit a242ec3ecfe6bede78f214902effe55ec2b028a1; input matrix materialization and participant-split validation completed in Colab. The aggregate-only transferred ZIP SHA-256 is a6d5e38711be7f7c6810ecefe3cda83121d1acd529bd7203db5cf955489d1cb0. See results/inference/ for the verified CSVs and software provenance. Clean Conda installation and the scoring-run R/limma version are not yet verified.

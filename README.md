@@ -83,7 +83,7 @@ Run synthetic unit tests after cloning:
 python -m unittest discover -s tests -p "test_*.py" -v
 ```
 
-Four-method stability tables have been calculated from committed gene lists. Paired inference code has passed synthetic tests, but real-data verification and biological validation are pending. The results are provisional and not clinical predictions.
+Four-method stability tables have been calculated from committed gene lists. Paired inference has completed on all 59 feasible within-cohort configurations: 81 pairwise AUROC tests, nine nominal p-values below 0.05, and none below 0.05 after Holm correction. See results/inference/. Biological validation and clean Conda installation remain pending. The results are provisional and not clinical predictions.
 
 ## License
 

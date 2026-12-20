@@ -1,0 +1,15 @@
+{
+  "code_commit": "a242ec3ecfe6bede78f214902effe55ec2b028a1",
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.16.3",
+    "openpyxl": "3.1.5"
+  },
+  "bootstrap_replicates": 2000,
+  "permutation_replicates": 10000,
+  "seed": 42,
+  "input_validation_completed": true
+}
