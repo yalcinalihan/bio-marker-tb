@@ -1,0 +1,307 @@
+[
+  {
+    "path": "benchmark_validation.json",
+    "bytes": 4363,
+    "sha256": "446b7c41e723b9afd40059bf6e10b3fd2346e052549ac6f5a25527adc8d6d816"
+  },
+  {
+    "path": "comparison/cross_cohort_auroc_comparison.csv",
+    "bytes": 4316,
+    "sha256": "1417a3b6a0e992033305c29d7827dbaac82ae04a4c05a5d0613c9de2d00c0c50"
+  },
+  {
+    "path": "comparison/cross_cohort_complete_case_macro_auroc.csv",
+    "bytes": 395,
+    "sha256": "fa257549616316c4cbf3d2f7862f3607b1df5732e90598cb454f274c21aa7176"
+  },
+  {
+    "path": "comparison/cross_cohort_four_method_metrics.csv",
+    "bytes": 16518,
+    "sha256": "09b0c7f1fa9f5f6114594c88fb58ef27331e46d6fc61d99705b63c0f1da68f0d"
+  },
+  {
+    "path": "comparison/execution_status.csv",
+    "bytes": 464,
+    "sha256": "0d8dd07446f9bde2d7477cfb92a2568ca0a93cf3bd8878f6c043cb3294f742b9"
+  },
+  {
+    "path": "comparison/loco_auroc_comparison.csv",
+    "bytes": 1367,
+    "sha256": "ce4e47936f24198db98c9eae9976b2ff76b74480d8be633d3f2faae40221ea15"
+  },
+  {
+    "path": "comparison/loco_complete_case_macro_auroc.csv",
+    "bytes": 393,
+    "sha256": "8ed44c41b8fe40d0d50a188fea4b015b333ea694ef3f54f380f1a9bc667a115a"
+  },
+  {
+    "path": "comparison/loco_four_method_metrics.csv",
+    "bytes": 5540,
+    "sha256": "1580d93bc2807f883604c0e70aa68737272ce5f9e086e49e0c3b51212424823c"
+  },
+  {
+    "path": "comparison/matched_auroc_comparison.csv",
+    "bytes": 1333,
+    "sha256": "349b9c446fae1788b1896eebba642dda4e7a751ac6ce4e3c3176d643d0c8e38b"
+  },
+  {
+    "path": "comparison/matched_complete_case_macro_auroc.csv",
+    "bytes": 394,
+    "sha256": "1a7fe2f1cadf3a4a4afd8945744fe07a422cb487623c581ae56662a72c6a1fde"
+  },
+  {
+    "path": "comparison/matched_four_method_metrics.csv",
+    "bytes": 5603,
+    "sha256": "730bd21fa7d91da4e9df38e59abb9fc923e9cfaa9d142ad10041df3d57c23619"
+  },
+  {
+    "path": "cross_cohort/glmnet_cross_cohort_genes.csv",
+    "bytes": 15492,
+    "sha256": "55bafb88391b4dff5c8e3a9135065891203fd64e7ae0a94798430022ae4a6d0a"
+  },
+  {
+    "path": "cross_cohort/glmnet_cross_cohort_metrics.json",
+    "bytes": 84227,
+    "sha256": "400718a67cbefcd287ff3e9aa371d31ac4597b65e2632342c9379b0544fa2682"
+  },
+  {
+    "path": "cross_cohort/glmnet_cross_cohort_summary.csv",
+    "bytes": 16576,
+    "sha256": "0c82f5e13e5e0aa354a636d0156ef793d57fea034fd9a5711d656a5f1abec686"
+  },
+  {
+    "path": "cross_cohort/limma_cross_cohort_genes.csv",
+    "bytes": 14012,
+    "sha256": "e702a8cd714ec81df4152ff1b264735764e18be718aacb8d90d1e5c026bc7086"
+  },
+  {
+    "path": "cross_cohort/limma_cross_cohort_metrics.json",
+    "bytes": 42905,
+    "sha256": "d116deeb66534e7188ae7624f060ff33ad1156f2cb017cdaac81403a54591405"
+  },
+  {
+    "path": "cross_cohort/limma_cross_cohort_summary.csv",
+    "bytes": 8741,
+    "sha256": "4d1e49c9bbe14a236a807fa0806a38d78df1de11c4fdec821584207921ee24db"
+  },
+  {
+    "path": "cross_cohort/random_forest_cross_cohort_genes.csv",
+    "bytes": 17916,
+    "sha256": "c043d2a13c617dfcd734b7e92d1e925f773811d9cbf980e75a828021870d2165"
+  },
+  {
+    "path": "cross_cohort/random_forest_cross_cohort_metrics.json",
+    "bytes": 43258,
+    "sha256": "e138d9e8170e298ee32c2b14d522f58d087c7c4b6b304b03b1734ec1f06e12ea"
+  },
+  {
+    "path": "cross_cohort/random_forest_cross_cohort_summary.csv",
+    "bytes": 9120,
+    "sha256": "a9593aff8480f8604b95806d286b93014739dd15f980a739b84770b787276f84"
+  },
+  {
+    "path": "environment.json",
+    "bytes": 357,
+    "sha256": "629a7643abde57f068ec0574cf4137710e4c62510dea0a276e465fb6b31d5f5d"
+  },
+  {
+    "path": "inference/paired_method_differences.csv",
+    "bytes": 17525,
+    "sha256": "a78a4999cec8297f5beeaa5c8f5c7cc834061729d316dd3e849db9a2d39d61e7"
+  },
+  {
+    "path": "inference/participant_metric_ci.csv",
+    "bytes": 9145,
+    "sha256": "7ff7caeba7031e7f3ea89174a92bd5a7b9bf41d76d37e7177e6af3afb582f9ba"
+  },
+  {
+    "path": "inference/prediction_reconstruction_status.csv",
+    "bytes": 1850,
+    "sha256": "f04d7f839a042a868ceae449aad2aedc9076d45bba0312f635add146d4239a73"
+  },
+  {
+    "path": "loco/glmnet_loco_genes.csv",
+    "bytes": 16256,
+    "sha256": "06fe66ecfa22e4ffb80ef9c0232781b6322fb16ab10c5e8df751bb6a701aef23"
+  },
+  {
+    "path": "loco/glmnet_loco_metrics.json",
+    "bytes": 37429,
+    "sha256": "7834c173828844d4e03c11da56deca86dcf19e3ce4cf6c1d35fd5ecc0f90430d"
+  },
+  {
+    "path": "loco/glmnet_loco_summary.csv",
+    "bytes": 4911,
+    "sha256": "18e490cedaff7ebb2f43fcb406cede70b6aca1f7f3085c46711a128031290ef6"
+  },
+  {
+    "path": "loco/limma_loco_genes.csv",
+    "bytes": 14012,
+    "sha256": "92886b412c59b354130ec1089975d60802d0b54050bd92fbedf7082e41e9bc4f"
+  },
+  {
+    "path": "loco/limma_loco_metrics.json",
+    "bytes": 18735,
+    "sha256": "be1c2615b8b08ce026a5d1fe99cfab936e19c3338e019ec0521eaa2feee49069"
+  },
+  {
+    "path": "loco/limma_loco_summary.csv",
+    "bytes": 2549,
+    "sha256": "f6d57517660438c0fd4e7cb6e70dcd4a2561e2ec4fb65b692c1f03da4a333454"
+  },
+  {
+    "path": "loco/random_forest_loco_genes.csv",
+    "bytes": 18286,
+    "sha256": "00c7abf513194d6b6e1ea07b2d5ba60c049982237ecc116329a207cf3fa79af5"
+  },
+  {
+    "path": "loco/random_forest_loco_metrics.json",
+    "bytes": 18912,
+    "sha256": "90c8bf59011f9b0bcd7b3da136c964e701ec133091dfff8431a44b5c47f5dc50"
+  },
+  {
+    "path": "loco/random_forest_loco_summary.csv",
+    "bytes": 2726,
+    "sha256": "5e9f0afaf515b295d849aa7f0f184b4465da9e2a8e86e1d1ebfcbdfc1d4b3714"
+  },
+  {
+    "path": "matched/glmnet_matched_genes.csv",
+    "bytes": 79335,
+    "sha256": "476c4acb90d687ec762e0d95d7c1f37d96c118db437d3b5d8e38cd67468803f6"
+  },
+  {
+    "path": "matched/glmnet_matched_metrics.json",
+    "bytes": 126987,
+    "sha256": "d36bfe630bbdc09bd7043af7ddb204656365a2b6d9af79e037863ba6586307ce"
+  },
+  {
+    "path": "matched/glmnet_matched_summary.csv",
+    "bytes": 4414,
+    "sha256": "cab4398983cdf52e69e2e5c66aba1c81bedd6361898229cdd954c4a8a65359bd"
+  },
+  {
+    "path": "matched/limma_matched_genes.csv",
+    "bytes": 73308,
+    "sha256": "fe20393b6d4ab84b80dc8052be3f375ec450fed2069e942cd03832db8e799d93"
+  },
+  {
+    "path": "matched/limma_matched_metrics.json",
+    "bytes": 63611,
+    "sha256": "55c269ee558affe1db87c5f9cdd0a3f9459d028579593f0e0ee878c97386f733"
+  },
+  {
+    "path": "matched/limma_matched_summary.csv",
+    "bytes": 2548,
+    "sha256": "f240eb9cf3e1174451641070bd7f4ed5b70db5ed239dd50b1a546340a1ca7f9b"
+  },
+  {
+    "path": "matched/random_forest_matched_genes.csv",
+    "bytes": 90229,
+    "sha256": "defa11b361be86f39f9f7717aee837a50d9cdbb459e1e01023e58e2e089c9c42"
+  },
+  {
+    "path": "matched/random_forest_matched_metrics.json",
+    "bytes": 63807,
+    "sha256": "0c8e36b7371db939c7eba17169bc24741efa1069b426ed3f26c753e6b52016c6"
+  },
+  {
+    "path": "matched/random_forest_matched_summary.csv",
+    "bytes": 2727,
+    "sha256": "b7b2e62b9239a4442a892b45537226ce0ba04013751d1401b43cea66618ada47"
+  },
+  {
+    "path": "native/elastic_net_native_metrics.json",
+    "bytes": 16780,
+    "sha256": "c9155e69f8924662edc7209d7f4951ad4dbcac23813a575266b3d2d0602cd846"
+  },
+  {
+    "path": "native/elastic_net_selected_genes.csv",
+    "bytes": 307884,
+    "sha256": "2c35a000870cc3a6bbe640ed6779155a14734b513a8acd269f504c1010ebeeac"
+  },
+  {
+    "path": "native/lasso_native_metrics.json",
+    "bytes": 16993,
+    "sha256": "1510d84ae20ba1d5bf00a67c87217364cd9da6b9b1f37c9ed97555631d5321c8"
+  },
+  {
+    "path": "native/lasso_selected_genes.csv",
+    "bytes": 19449,
+    "sha256": "fba752e9e47ea35b7911194d716e1a49e4e11759fc277d7f8d9ea2bf8dfc9ce9"
+  },
+  {
+    "path": "stability_four_method/between_method_fold_overlap.csv",
+    "bytes": 38404,
+    "sha256": "aa17c511ce7243b7e64ec121804f2ff0f07d9fddb7d2ec248e3be0637a7170cb"
+  },
+  {
+    "path": "stability_four_method/cross_source_gene_frequency.csv",
+    "bytes": 39451,
+    "sha256": "dc2bf8806da52d443b17f2b601c9b640beeadadabcfdf24322d8d9bda81bb0ea"
+  },
+  {
+    "path": "stability_four_method/cross_source_overlap.csv",
+    "bytes": 7031,
+    "sha256": "54e75e915216746ac72c64b6324165e924b9936b4163f4e33b70e322b861708a"
+  },
+  {
+    "path": "stability_four_method/cross_source_stability_summary.csv",
+    "bytes": 1187,
+    "sha256": "bc44bdca3183c0c1ca6831287ec3ab50b1049d14024aae7c87c60d121f243a77"
+  },
+  {
+    "path": "stability_four_method/matched_complete_case_macro_jaccard.csv",
+    "bytes": 398,
+    "sha256": "62c125aeafbb8facefc79587a14b81354da8a2096be0bace2f2bbafa2628da33"
+  },
+  {
+    "path": "stability_four_method/matched_gene_frequency.csv",
+    "bytes": 175741,
+    "sha256": "ad8ce490033c27e8d3c57c434e6de10ae6ba5f47dd8f7b961d98dcc77753b170"
+  },
+  {
+    "path": "stability_four_method/matched_stability_summary.csv",
+    "bytes": 5855,
+    "sha256": "6ef3cdabd316fa2632f09db9cb75afaa6c188beaa05820b06ce5a40f759d5489"
+  },
+  {
+    "path": "stability_four_method/within_method_fold_overlap.csv",
+    "bytes": 49599,
+    "sha256": "5a69990d4f1c39b0949d040f6f9aa48af34ff0321a144530a88049535f299121"
+  },
+  {
+    "path": "stability_glmnet/between_method_fold_overlap.csv",
+    "bytes": 5931,
+    "sha256": "1436d90d8e64dac1953dca597c067c39317cd3411a6076be8e7f382914b00bfb"
+  },
+  {
+    "path": "stability_glmnet/cross_source_gene_frequency.csv",
+    "bytes": 18753,
+    "sha256": "9fdd381449053e3bc68e1917c5321b83e65ffbf89ebf2eb34d63675bd9ddf693"
+  },
+  {
+    "path": "stability_glmnet/cross_source_overlap.csv",
+    "bytes": 3414,
+    "sha256": "31e35f17c3bb41cced632d1a75ba162702f2444c89491606b32b10cf827bb2b0"
+  },
+  {
+    "path": "stability_glmnet/cross_source_stability_summary.csv",
+    "bytes": 641,
+    "sha256": "5683c189298de36ae46d26ea2e3ae9d035abb9a3a11c55a7f0ffff38335b602e"
+  },
+  {
+    "path": "stability_glmnet/fold_gene_frequency.csv",
+    "bytes": 286559,
+    "sha256": "972e01f65e0612b3889d92dd77c9f17be9b5ae735f93c0e6d27a0b1496162f5c"
+  },
+  {
+    "path": "stability_glmnet/fold_stability_summary.csv",
+    "bytes": 3665,
+    "sha256": "cd83acea50a9c5ca747f4d4c57e9666d7b926b99e233b0290bd18d38e5f8f4ac"
+  },
+  {
+    "path": "stability_glmnet/within_method_fold_overlap.csv",
+    "bytes": 30092,
+    "sha256": "2a23bd7528dd9e4fe01b52fe28ab84008db206e683d51368a2edd338db65d14d"
+  }
+]

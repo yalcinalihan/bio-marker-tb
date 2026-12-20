@@ -9,8 +9,21 @@ To preserve the original glmnet and R versions, glmnet 5.2, limma 4.0.1 and stat
 - All four committed expression matrices reassembled and SHA-256 validated.
 - All four cohort participant-stratified split SHA-256 values matched the previously committed validation report.
 - All 10 automated unit tests passed in the newly installed Conda environment (7.686 s).
-- Full model pipeline launched separately against the committed processed matrices, writing to a new output directory. Model rerun is in progress; no final exit status or equivalence claim yet.
+- Full model pipeline executed against the committed processed matrices with an unchanged clean worktree, writing to a new output directory. Exit code 0; wall time 12 min 54.324 s (21:08:54–21:21:48 local).
 
 The benchmark runner starts from the committed, validated processed inputs. Downloading and regenerating all raw input data is a separate preprocessing reproduction step, not part of this model pipeline test.
 
 Environment and aggregate validation output: `results/reproduction/`.
+
+## Full-run comparison
+
+| Experiment | Configurations | Matching status | Valid results | AUROC / AP / sensitivity / specificity matching (absolute tolerance 1e-10) |
+|---|---:|---:|---:|---:|
+| Within cohort matched | 64 | 64 | 59 | 59 |
+| Directed cross cohort | 192 | 192 | 183 | 183 |
+| Pooled LOCO | 64 | 64 | 62 | 62 |
+| Total matched-panel experiments | 320 | 320 | 304 | 304 |
+
+All 16 infeasible LASSO configurations matched status. All ten four-method comparison CSVs, eight four-method stability CSVs and three inference CSVs matched within absolute tolerance 1e-10. All 59 prediction reconstructions passed; 81 AUROC tests yielded nine nominal p-values below .05 and zero Holm-adjusted p-values below .05, identical to the prior inference outputs. Native glmnet is separate: six of eight AUROCs matched; native LASSO ACS changed from 0.720721 to 0.715807 and Leicester from 0.879331 to 0.884110 (maximum absolute difference 0.004914). Native AP also differed in these two cases. Sensitivity and specificity matched for all eight native runs. The source of this discrepancy is unconfirmed; numerical/library or fitting differences across platforms are plausible. No original results were overwritten.
+
+Evidence: `results/reproduction/full_pipeline_verification.json`, `configuration_differences.csv`, `reproduction_summary.csv`, `output_manifest.json` and `execution_stages.txt`. Reproduction comparison script: `python -m benchmark.compare_reproduction --reference results --reproduced results_reproduction --output reproduction_comparison`.

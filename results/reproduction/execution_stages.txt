@@ -1,0 +1,41 @@
+Started: 2026-12-20T21:08:54+03:00
++ <REPRODUCTION_ROOT>/benchmark_env/bin/python datasets/materialize_processed.py
++ <REPRODUCTION_ROOT>/benchmark_env/bin/python -m benchmark.validate --output <REPRODUCTION_ROOT>/full_reproduction/benchmark_validation.json
++ <REPRODUCTION_ROOT>/benchmark_env/bin/python -m unittest discover -s tests -p test_*.py -v
+Ran 10 tests in 7.686s
+OK
++ <REPRODUCTION_ROOT>/benchmark_env/bin/python models/lasso/lasso.py --output <REPRODUCTION_ROOT>/full_reproduction/native
++ <REPRODUCTION_ROOT>/benchmark_env/bin/python models/elastic-net/elastic_net.py --output <REPRODUCTION_ROOT>/full_reproduction/native
++ <REPRODUCTION_ROOT>/benchmark_env/bin/python models/glmnet/run_matched.py --output <REPRODUCTION_ROOT>/full_reproduction/matched
++ <REPRODUCTION_ROOT>/benchmark_env/bin/python models/limma/run_matched.py --output <REPRODUCTION_ROOT>/full_reproduction/matched
++ <REPRODUCTION_ROOT>/benchmark_env/bin/python models/random-forest/run_matched.py --output <REPRODUCTION_ROOT>/full_reproduction/matched
++ <REPRODUCTION_ROOT>/benchmark_env/bin/python models/glmnet/run_cross_cohort.py --output <REPRODUCTION_ROOT>/full_reproduction/cross_cohort
++ <REPRODUCTION_ROOT>/benchmark_env/bin/python models/limma/run_cross_cohort.py --output <REPRODUCTION_ROOT>/full_reproduction/cross_cohort
++ <REPRODUCTION_ROOT>/benchmark_env/bin/python models/random-forest/run_cross_cohort.py --output <REPRODUCTION_ROOT>/full_reproduction/cross_cohort
++ <REPRODUCTION_ROOT>/benchmark_env/bin/python models/glmnet/run_loco.py --output <REPRODUCTION_ROOT>/full_reproduction/loco
++ <REPRODUCTION_ROOT>/benchmark_env/bin/python models/limma/run_loco.py --output <REPRODUCTION_ROOT>/full_reproduction/loco
++ <REPRODUCTION_ROOT>/benchmark_env/bin/python models/random-forest/run_loco.py --output <REPRODUCTION_ROOT>/full_reproduction/loco
++ <REPRODUCTION_ROOT>/benchmark_env/bin/python -m benchmark.gene_stability --native <REPRODUCTION_ROOT>/full_reproduction/native --matched <REPRODUCTION_ROOT>/full_reproduction/matched --cross <REPRODUCTION_ROOT>/full_reproduction/cross_cohort --gene-universe <REPRODUCTION_ROOT>/repo/datasets/common_genes.txt --output <REPRODUCTION_ROOT>/full_reproduction/stability_glmnet
+Validated all inputs; stability analysis completed.
++ <REPRODUCTION_ROOT>/benchmark_env/bin/python -m benchmark.compare_results --results <REPRODUCTION_ROOT>/full_reproduction --output <REPRODUCTION_ROOT>/full_reproduction/comparison
++ <REPRODUCTION_ROOT>/benchmark_env/bin/python -m benchmark.four_method_stability --results <REPRODUCTION_ROOT>/full_reproduction --gene-universe <REPRODUCTION_ROOT>/repo/datasets/common_genes.txt --output <REPRODUCTION_ROOT>/full_reproduction/stability_four_method
++ <REPRODUCTION_ROOT>/benchmark_env/bin/python -m benchmark.paired_inference --results <REPRODUCTION_ROOT>/full_reproduction --output <REPRODUCTION_ROOT>/full_reproduction/inference
+acs k=5: 4 method predictions verified
+acs k=10: 4 method predictions verified
+acs k=20: 4 method predictions verified
+acs k=50: 3 method predictions verified
+gc6_74 k=5: 4 method predictions verified
+gc6_74 k=10: 4 method predictions verified
+gc6_74 k=20: 4 method predictions verified
+gc6_74 k=50: 4 method predictions verified
+leicester k=5: 4 method predictions verified
+leicester k=10: 4 method predictions verified
+leicester k=20: 3 method predictions verified
+leicester k=50: 3 method predictions verified
+brazil k=5: 4 method predictions verified
+brazil k=10: 4 method predictions verified
+brazil k=20: 3 method predictions verified
+brazil k=50: 3 method predictions verified
+81 feasible pairwise AUROC tests; Holm adjusted.
+Aggregate benchmark run complete: <REPRODUCTION_ROOT>/full_reproduction
+Finished: 2026-12-20T21:21:48+03:00; exit=0

@@ -1,0 +1,15 @@
+experiment,method,configurations,status_matches,paired_valid,auroc_exact_1e_10,auroc_max_abs_delta,auroc_mean_abs_delta,ap_exact_1e_10,ap_max_abs_delta,ap_mean_abs_delta,sensitivity_exact_1e_10,sensitivity_max_abs_delta,sensitivity_mean_abs_delta,specificity_exact_1e_10,specificity_max_abs_delta,specificity_mean_abs_delta
+cross_cohort,elastic_net,48,48,48,48,0.0,0.0,48,0.0,0.0,48,0.0,0.0,48,0.0,0.0
+cross_cohort,lasso,48,48,39,39,0.0,0.0,39,0.0,0.0,39,0.0,0.0,39,0.0,0.0
+cross_cohort,limma,48,48,48,48,0.0,0.0,48,0.0,0.0,48,0.0,0.0,48,0.0,0.0
+cross_cohort,random_forest,48,48,48,48,0.0,0.0,48,0.0,0.0,48,0.0,0.0,48,0.0,0.0
+loco,elastic_net,16,16,16,16,0.0,0.0,16,0.0,0.0,16,0.0,0.0,16,0.0,0.0
+loco,lasso,16,16,14,14,0.0,0.0,14,0.0,0.0,14,0.0,0.0,14,0.0,0.0
+loco,limma,16,16,16,16,0.0,0.0,16,0.0,0.0,16,0.0,0.0,16,0.0,0.0
+loco,random_forest,16,16,16,16,0.0,0.0,16,0.0,0.0,16,0.0,0.0,16,0.0,0.0
+matched,elastic_net,16,16,16,16,0.0,0.0,16,0.0,0.0,16,0.0,0.0,16,0.0,0.0
+matched,lasso,16,16,11,11,0.0,0.0,11,0.0,0.0,11,0.0,0.0,11,0.0,0.0
+matched,limma,16,16,16,16,0.0,0.0,16,0.0,0.0,16,0.0,0.0,16,0.0,0.0
+matched,random_forest,16,16,16,16,0.0,0.0,16,0.0,0.0,16,0.0,0.0,16,0.0,0.0
+native,elastic_net,4,4,4,4,0.0,0.0,4,0.0,0.0,4,0.0,0.0,4,0.0,0.0
+native,lasso,4,4,4,2,0.004914004914005066,0.0024232443587282604,2,0.004170397547442528,0.0015975183241325186,4,0.0,0.0,4,0.0,0.0
