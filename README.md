@@ -39,6 +39,20 @@ Alternatively, see [the Colab runner](notebooks/01_Preprocessing.ipynb). Files d
 - [Preprocessing audit](results/preprocessing_audit.json): aggregate results and checksums from the team's Colab run.
 - [Common gene IDs](datasets/common_genes.txt): exact feature universe from that run.
 
+## Reproduce the full benchmark
+
+From a fresh clone, create the candidate Conda environment above. The solver and exact scoring-run limma version are not yet verified. Record the actual installed versions; do not substitute package versions silently.
+
+```bash
+# Verify packages, matrix checksums, participant splits, and unit tests
+python run_benchmark.py --output results_reproduction_check --validate-only
+
+# Run all four methods; generates aggregate results in a new directory
+python run_benchmark.py --output results_reproduction
+```
+
+The runner records the actual software versions and git commit in environment.json, and stops on a failed stage. It does not overwrite an existing nonempty result directory. It also computes the existing glmnet stability analysis; full four-method statistical/stability synthesis remains a separate pending step.
+
 ## Evaluation and current status
 
 The initial coursework focuses on four methods: LASSO, elastic net, limma, and random forest importance. The [shared evaluation protocol](benchmark/README.md), participant-stratified nested validation splits, metric utilities, shared ridge classifier (`benchmark/matched_classifier.py`), and gene-scoring runner (`benchmark/scoring_runner.py`) are implemented. See [the split validation report](results/benchmark_validation.json) (infrastructure checks only).
