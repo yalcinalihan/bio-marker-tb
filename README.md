@@ -59,7 +59,13 @@ python -m benchmark.compare_results --results results --output comparison_existi
 
 The comparison includes a complete status grid, paired cohort/panel AUROC tables, and equal-cohort means only on complete configurations shared by all four methods. Native glmnet scores are excluded from that comparison.
 
-The runner records the actual software versions and git commit in environment.json, and stops on a failed stage. It does not overwrite an existing nonempty result directory. It also computes the existing glmnet stability analysis; full four-method statistical/stability synthesis remains a separate pending step.
+The runner records the actual software versions and git commit in environment.json, and stops on a failed stage. It does not overwrite an existing nonempty result directory. It computes both native glmnet and four-method matched/cross-source stability, then reconstructs held-out predictions and verifies every recorded fold and pooled metric before aggregate inference. The inference code never writes individual predictions. Reproduce the four-method stability and inference independently:
+```bash
+python -m benchmark.four_method_stability --results results --gene-universe datasets/common_genes.txt --output stability_reproduction
+python datasets/materialize_processed.py
+python -m benchmark.paired_inference --results results --output inference_reproduction
+```
+For inference use the original scikit-learn version (1.6.1); the committed panels and tuned C values are reused, not reselected. The second command checks the input matrix hashes. Any reconstruction metric mismatch aborts inference.
 
 ## Evaluation and current status
 
@@ -77,7 +83,7 @@ Run synthetic unit tests after cloning:
 python -m unittest discover -s tests -p "test_*.py" -v
 ```
 
-Uncertainty estimates, biological validation, and full four-method stability/statistical synthesis remain pending. The results are provisional and not clinical predictions.
+Four-method stability tables have been calculated from committed gene lists. Paired inference code has passed synthetic tests, but real-data verification and biological validation are pending. The results are provisional and not clinical predictions.
 
 ## License
 

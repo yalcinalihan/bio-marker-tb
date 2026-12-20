@@ -84,24 +84,26 @@ def analyze_folds(panels,experiment,p):
             defined_pairs=len(local),chance_corrected_stability=stability(list(sets.values()),p) if complete else None))
     return summaries,freq,pairs
 
-def between_methods(panels,p):
+def between_methods(panels,p,methods=METHODS):
     rows=[]
     for cohort in COHORTS:
         for k in SIZES:
-            a=panels[(cohort,"lasso",k)]
-            b=panels[(cohort,"elastic_net",k)]
-            for f in range(5):
-                row=dict(cohort=cohort,panel_size=k,fold=f,status="ok" if f in a and f in b else "infeasible")
-                if row["status"]=="ok":
-                    row.update(overlap(a[f],b[f],p))
-                rows.append(row)
+            for ma,mb in itertools.combinations(methods,2):
+                a=panels[(cohort,ma,k)]
+                b=panels[(cohort,mb,k)]
+                for f in range(5):
+                    row=dict(cohort=cohort,panel_size=k,fold=f,method_a=ma,method_b=mb,
+                             status="ok" if f in a and f in b else "infeasible")
+                    if row["status"]=="ok":
+                        row.update(overlap(a[f],b[f],p))
+                    rows.append(row)
     return rows
 
-def cross_source(table,records,universe):
+def cross_source(table,records,universe,methods=METHODS):
     """One panel per training source, never count the three target tests as three selections."""
     assert not table.duplicated(["source","method","panel_size","gene"]).any()
     panels={}
-    for source,method,k in itertools.product(COHORTS,METHODS,SIZES):
+    for source,method,k in itertools.product(COHORTS,methods,SIZES):
         states=[r["status"] for r in records if (r["source"],r["method"],r["panel_size"])==(source,method,k)]
         assert len(states)==3 and len(set(states))==1
         sub=table[(table.source==source)&(table.method==method)&(table.panel_size==k)]
@@ -112,7 +114,7 @@ def cross_source(table,records,universe):
         else:
             assert sub.empty
     pairs=[]; freq=[]; summaries=[]
-    for method,k in itertools.product(METHODS,SIZES):
+    for method,k in itertools.product(methods,SIZES):
         available={c:panels[(c,method,k)] for c in COHORTS if (c,method,k) in panels}
         m=len(available); counts={}
         for gset in available.values():

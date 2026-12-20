@@ -42,3 +42,6 @@ The workflow runner, data preparation scripts, candidate Conda environment, and 
 
 ## Result provenance
 The glmnet matched, cross-cohort, LOCO and stability artifacts were generated in Colab from code commit `7cebd59e57e2d620e861bd251105330f13121fa5`, with R 4.6.2, glmnet 5.2, and scikit-learn 1.6.1. Transferred ZIP SHA-256: `4e738cf89f63832b1f9803eb27439a11cb49817d05c7495e79f70506f69cd053`. The archive passed ZIP integrity checks. Comparison tables were computed from these outputs and previously committed limma/random forest summaries with the shared comparison script. The public outputs contain aggregated metrics and gene IDs, not individual patient-level predictions.
+
+## Additional preliminary stability analysis
+The mean pairwise Jaccard similarity across five outer folds was calculated for all four methods, averaging only over cohorts with complete results for all four methods at each panel size. At k=10 (all four cohorts), LASSO = 0.161, elastic net = 0.261, limma = 0.369 and random forest = 0.153. The higher limma stability is descriptive; the result does not establish biological validity or statistically significant superiority. At k=20 and 50, only two and one cohorts respectively support a complete four-method comparison, so these macro averages should not be compared directly across panel sizes.

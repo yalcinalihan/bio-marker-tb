@@ -30,7 +30,7 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
     py = sys.executable
     versions = {"python": platform.python_version(), "platform": platform.platform()}
-    for package in ("numpy", "pandas", "scikit-learn", "openpyxl"):
+    for package in ("numpy", "pandas", "scikit-learn", "scipy", "openpyxl"):
         versions[package] = metadata.version(package)
     versions["R_packages"] = subprocess.check_output(
         ["Rscript", "-e", 'cat(R.version.string, "\\n"); for (p in c("glmnet","limma")) cat(p, as.character(packageVersion(p)), "\\n")'],
@@ -54,6 +54,9 @@ def main():
         "--matched", out / "matched", "--cross", out / "cross_cohort",
         "--gene-universe", ROOT / "datasets/common_genes.txt", "--output", out / "stability_glmnet")
     run(py, "-m", "benchmark.compare_results", "--results", out, "--output", out / "comparison")
+    run(py, "-m", "benchmark.four_method_stability", "--results", out,
+        "--gene-universe", ROOT / "datasets/common_genes.txt", "--output", out / "stability_four_method")
+    run(py, "-m", "benchmark.paired_inference", "--results", out, "--output", out / "inference")
     print("Aggregate benchmark run complete:", out)
 
 if __name__ == "__main__":
