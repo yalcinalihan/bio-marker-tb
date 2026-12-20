@@ -1,0 +1,16 @@
+experiment,method,status,configurations
+matched,elastic_net,ok,16
+matched,lasso,incomplete_panel,5
+matched,lasso,ok,11
+matched,limma,ok,16
+matched,random_forest,ok,16
+cross_cohort,elastic_net,ok,48
+cross_cohort,lasso,no_feasible_source_cv_candidate,9
+cross_cohort,lasso,ok,39
+cross_cohort,limma,ok,48
+cross_cohort,random_forest,ok,48
+loco,elastic_net,ok,16
+loco,lasso,no_feasible_inner_cohort_candidate,2
+loco,lasso,ok,14
+loco,limma,ok,16
+loco,random_forest,ok,16

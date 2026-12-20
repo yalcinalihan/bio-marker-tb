@@ -1,0 +1,1442 @@
+[
+  {
+    "target": "acs",
+    "training_cohorts": [
+      "gc6_74",
+      "leicester",
+      "brazil"
+    ],
+    "method": "lasso",
+    "panel_size": 5,
+    "training_samples": 652,
+    "training_participants": 473,
+    "target_participants": 107,
+    "target_progressors": 33,
+    "alpha": 1.0,
+    "C": 0.01,
+    "inner_macro_auroc": 0.8546162252882684,
+    "inner_cohort_auroc": {
+      "gc6_74": 0.7159330759330759,
+      "leicester": 0.91636798088411,
+      "brazil": 0.9315476190476191
+    },
+    "status": "ok",
+    "n_genes": 5,
+    "lambda_ratio": 0.413518554200014,
+    "path_nonzero": 5,
+    "participant": {
+      "auroc": 0.7694512694512694,
+      "auprc_ap": 0.7029902879826586,
+      "sensitivity": 0.09090909090909091,
+      "specificity": 1.0,
+      "threshold": 0.5,
+      "n": 107,
+      "positive": 33
+    },
+    "sample": {
+      "auroc": 0.7500912741876596,
+      "auprc_ap": 0.5642772898875439,
+      "sensitivity": 0.15151515151515152,
+      "specificity": 0.9879518072289156,
+      "threshold": 0.5,
+      "n": 232,
+      "positive": 66
+    },
+    "sample_probability_mean": 0.21099789294247343,
+    "sample_probability_min": 0.07223449051240055,
+    "sample_probability_max": 0.7769472569341336
+  },
+  {
+    "target": "acs",
+    "training_cohorts": [
+      "gc6_74",
+      "leicester",
+      "brazil"
+    ],
+    "method": "lasso",
+    "panel_size": 10,
+    "training_samples": 652,
+    "training_participants": 473,
+    "target_participants": 107,
+    "target_progressors": 33,
+    "alpha": 1.0,
+    "C": 0.01,
+    "inner_macro_auroc": 0.8290960392035661,
+    "inner_cohort_auroc": {
+      "gc6_74": 0.6863835263835264,
+      "leicester": 0.9199522102747909,
+      "brazil": 0.880952380952381
+    },
+    "status": "ok",
+    "n_genes": 10,
+    "lambda_ratio": 0.213238810504623,
+    "path_nonzero": 16,
+    "participant": {
+      "auroc": 0.8013923013923013,
+      "auprc_ap": 0.7221419500455126,
+      "sensitivity": 0.09090909090909091,
+      "specificity": 1.0,
+      "threshold": 0.5,
+      "n": 107,
+      "positive": 33
+    },
+    "sample": {
+      "auroc": 0.7936290617013508,
+      "auprc_ap": 0.6110696083671463,
+      "sensitivity": 0.15151515151515152,
+      "specificity": 0.9879518072289156,
+      "threshold": 0.5,
+      "n": 232,
+      "positive": 66
+    },
+    "sample_probability_mean": 0.23530159837304382,
+    "sample_probability_min": 0.06358638537968796,
+    "sample_probability_max": 0.8183146265396098
+  },
+  {
+    "target": "acs",
+    "training_cohorts": [
+      "gc6_74",
+      "leicester",
+      "brazil"
+    ],
+    "method": "lasso",
+    "panel_size": 20,
+    "training_samples": 652,
+    "training_participants": 473,
+    "target_participants": 107,
+    "target_progressors": 33,
+    "alpha": 1.0,
+    "C": 0.01,
+    "inner_macro_auroc": 0.6928217426335705,
+    "inner_cohort_auroc": {
+      "gc6_74": 0.6854054054054053,
+      "leicester": 0.8900836320191159,
+      "brazil": 0.5029761904761905
+    },
+    "status": "ok",
+    "n_genes": 20,
+    "lambda_ratio": 0.17099759466767,
+    "path_nonzero": 24,
+    "participant": {
+      "auroc": 0.7960687960687961,
+      "auprc_ap": 0.6747423212419027,
+      "sensitivity": 0.06060606060606061,
+      "specificity": 0.9864864864864865,
+      "threshold": 0.5,
+      "n": 107,
+      "positive": 33
+    },
+    "sample": {
+      "auroc": 0.7928075940124132,
+      "auprc_ap": 0.6115880714944956,
+      "sensitivity": 0.15151515151515152,
+      "specificity": 0.9698795180722891,
+      "threshold": 0.5,
+      "n": 232,
+      "positive": 66
+    },
+    "sample_probability_mean": 0.22523288968004504,
+    "sample_probability_min": 0.05768048134733457,
+    "sample_probability_max": 0.8180487045212573
+  },
+  {
+    "target": "acs",
+    "training_cohorts": [
+      "gc6_74",
+      "leicester",
+      "brazil"
+    ],
+    "method": "lasso",
+    "panel_size": 50,
+    "training_samples": 652,
+    "training_participants": 473,
+    "target_participants": 107,
+    "target_progressors": 33,
+    "status": "no_feasible_inner_cohort_candidate"
+  },
+  {
+    "target": "acs",
+    "training_cohorts": [
+      "gc6_74",
+      "leicester",
+      "brazil"
+    ],
+    "method": "elastic_net",
+    "panel_size": 5,
+    "training_samples": 652,
+    "training_participants": 473,
+    "target_participants": 107,
+    "target_progressors": 33,
+    "alpha": 0.5,
+    "C": 0.01,
+    "inner_macro_auroc": 0.8815022203463064,
+    "inner_cohort_auroc": {
+      "gc6_74": 0.7214929214929214,
+      "leicester": 0.9438470728793309,
+      "brazil": 0.9791666666666667
+    },
+    "status": "ok",
+    "n_genes": 5,
+    "lambda_ratio": 0.643054083417572,
+    "path_nonzero": 9,
+    "participant": {
+      "auroc": 0.7829647829647829,
+      "auprc_ap": 0.6774960018391165,
+      "sensitivity": 0.030303030303030304,
+      "specificity": 1.0,
+      "threshold": 0.5,
+      "n": 107,
+      "positive": 33
+    },
+    "sample": {
+      "auroc": 0.7381343556042351,
+      "auprc_ap": 0.5281014100582988,
+      "sensitivity": 0.09090909090909091,
+      "specificity": 0.9879518072289156,
+      "threshold": 0.5,
+      "n": 232,
+      "positive": 66
+    },
+    "sample_probability_mean": 0.14175053028489967,
+    "sample_probability_min": 0.04475688907522607,
+    "sample_probability_max": 0.6917965673695317
+  },
+  {
+    "target": "acs",
+    "training_cohorts": [
+      "gc6_74",
+      "leicester",
+      "brazil"
+    ],
+    "method": "elastic_net",
+    "panel_size": 10,
+    "training_samples": 652,
+    "training_participants": 473,
+    "target_participants": 107,
+    "target_progressors": 33,
+    "alpha": 0.5,
+    "C": 0.01,
+    "inner_macro_auroc": 0.8688686228471175,
+    "inner_cohort_auroc": {
+      "gc6_74": 0.7271042471042471,
+      "leicester": 0.927120669056153,
+      "brazil": 0.9523809523809523
+    },
+    "status": "ok",
+    "n_genes": 10,
+    "lambda_ratio": 0.515669268860623,
+    "path_nonzero": 11,
+    "participant": {
+      "auroc": 0.8292383292383292,
+      "auprc_ap": 0.7430438490772866,
+      "sensitivity": 0.06060606060606061,
+      "specificity": 1.0,
+      "threshold": 0.5,
+      "n": 107,
+      "positive": 33
+    },
+    "sample": {
+      "auroc": 0.7939941584519897,
+      "auprc_ap": 0.5879478757474794,
+      "sensitivity": 0.15151515151515152,
+      "specificity": 0.9819277108433735,
+      "threshold": 0.5,
+      "n": 232,
+      "positive": 66
+    },
+    "sample_probability_mean": 0.19075902866309247,
+    "sample_probability_min": 0.06549051448368853,
+    "sample_probability_max": 0.8025463972825281
+  },
+  {
+    "target": "acs",
+    "training_cohorts": [
+      "gc6_74",
+      "leicester",
+      "brazil"
+    ],
+    "method": "elastic_net",
+    "panel_size": 20,
+    "training_samples": 652,
+    "training_participants": 473,
+    "target_participants": 107,
+    "target_progressors": 33,
+    "alpha": 0.1,
+    "C": 0.01,
+    "inner_macro_auroc": 0.8726852351583534,
+    "inner_cohort_auroc": {
+      "gc6_74": 0.7409009009009009,
+      "leicester": 0.9366786140979688,
+      "brazil": 0.9404761904761905
+    },
+    "status": "ok",
+    "n_genes": 20,
+    "lambda_ratio": 0.515669268860623,
+    "path_nonzero": 34,
+    "participant": {
+      "auroc": 0.8333333333333334,
+      "auprc_ap": 0.7560997101372822,
+      "sensitivity": 0.06060606060606061,
+      "specificity": 1.0,
+      "threshold": 0.5,
+      "n": 107,
+      "positive": 33
+    },
+    "sample": {
+      "auroc": 0.8053121577217963,
+      "auprc_ap": 0.5967369886792778,
+      "sensitivity": 0.15151515151515152,
+      "specificity": 0.9819277108433735,
+      "threshold": 0.5,
+      "n": 232,
+      "positive": 66
+    },
+    "sample_probability_mean": 0.17663936431645474,
+    "sample_probability_min": 0.04695079147724284,
+    "sample_probability_max": 0.7957399715735355
+  },
+  {
+    "target": "acs",
+    "training_cohorts": [
+      "gc6_74",
+      "leicester",
+      "brazil"
+    ],
+    "method": "elastic_net",
+    "panel_size": 50,
+    "training_samples": 652,
+    "training_participants": 473,
+    "target_participants": 107,
+    "target_progressors": 33,
+    "alpha": 0.1,
+    "C": 0.01,
+    "inner_macro_auroc": 0.847691481804385,
+    "inner_cohort_auroc": {
+      "gc6_74": 0.7249420849420849,
+      "leicester": 0.9103942652329748,
+      "brazil": 0.9077380952380952
+    },
+    "status": "ok",
+    "n_genes": 50,
+    "lambda_ratio": 0.331603229033777,
+    "path_nonzero": 61,
+    "participant": {
+      "auroc": 0.7702702702702702,
+      "auprc_ap": 0.7135470738613119,
+      "sensitivity": 0.06060606060606061,
+      "specificity": 1.0,
+      "threshold": 0.5,
+      "n": 107,
+      "positive": 33
+    },
+    "sample": {
+      "auroc": 0.7858707557502739,
+      "auprc_ap": 0.5933625598195507,
+      "sensitivity": 0.16666666666666666,
+      "specificity": 0.9879518072289156,
+      "threshold": 0.5,
+      "n": 232,
+      "positive": 66
+    },
+    "sample_probability_mean": 0.1827961909654744,
+    "sample_probability_min": 0.037032760909447286,
+    "sample_probability_max": 0.8877336236092491
+  },
+  {
+    "target": "gc6_74",
+    "training_cohorts": [
+      "acs",
+      "leicester",
+      "brazil"
+    ],
+    "method": "lasso",
+    "panel_size": 5,
+    "training_samples": 472,
+    "training_participants": 246,
+    "target_participants": 334,
+    "target_progressors": 75,
+    "alpha": 1.0,
+    "C": 0.01,
+    "inner_macro_auroc": 0.7057241136542212,
+    "inner_cohort_auroc": {
+      "acs": 0.610974610974611,
+      "leicester": 0.9020310633213859,
+      "brazil": 0.6041666666666666
+    },
+    "status": "ok",
+    "n_genes": 5,
+    "lambda_ratio": 0.643054083417572,
+    "path_nonzero": 5,
+    "participant": {
+      "auroc": 0.7039897039897038,
+      "auprc_ap": 0.4787451324423087,
+      "sensitivity": 0.09333333333333334,
+      "specificity": 0.9884169884169884,
+      "threshold": 0.5,
+      "n": 334,
+      "positive": 75
+    },
+    "sample": {
+      "auroc": 0.6822760951514364,
+      "auprc_ap": 0.49319968582909557,
+      "sensitivity": 0.10204081632653061,
+      "specificity": 0.9904458598726115,
+      "threshold": 0.5,
+      "n": 412,
+      "positive": 98
+    },
+    "sample_probability_mean": 0.1717424374635581,
+    "sample_probability_min": 0.04307222502225537,
+    "sample_probability_max": 0.7198660409984623
+  },
+  {
+    "target": "gc6_74",
+    "training_cohorts": [
+      "acs",
+      "leicester",
+      "brazil"
+    ],
+    "method": "lasso",
+    "panel_size": 10,
+    "training_samples": 472,
+    "training_participants": 246,
+    "target_participants": 334,
+    "target_progressors": 75,
+    "alpha": 1.0,
+    "C": 10.0,
+    "inner_macro_auroc": 0.749989192865537,
+    "inner_cohort_auroc": {
+      "acs": 0.7235872235872236,
+      "leicester": 0.8864994026284349,
+      "brazil": 0.6398809523809524
+    },
+    "status": "ok",
+    "n_genes": 10,
+    "lambda_ratio": 0.265914794847249,
+    "path_nonzero": 11,
+    "participant": {
+      "auroc": 0.7058429858429859,
+      "auprc_ap": 0.49738994371208367,
+      "sensitivity": 0.25333333333333335,
+      "specificity": 0.9536679536679536,
+      "threshold": 0.5,
+      "n": 334,
+      "positive": 75
+    },
+    "sample": {
+      "auroc": 0.6804562589366956,
+      "auprc_ap": 0.502020217682488,
+      "sensitivity": 0.2755102040816326,
+      "specificity": 0.9522292993630573,
+      "threshold": 0.5,
+      "n": 412,
+      "positive": 98
+    },
+    "sample_probability_mean": 0.19597732928161324,
+    "sample_probability_min": 0.0012420268727034714,
+    "sample_probability_max": 0.9882228598951637
+  },
+  {
+    "target": "gc6_74",
+    "training_cohorts": [
+      "acs",
+      "leicester",
+      "brazil"
+    ],
+    "method": "lasso",
+    "panel_size": 20,
+    "training_samples": 472,
+    "training_participants": 246,
+    "target_participants": 334,
+    "target_progressors": 75,
+    "alpha": 1.0,
+    "C": 0.01,
+    "inner_macro_auroc": 0.7829029892201934,
+    "inner_cohort_auroc": {
+      "acs": 0.7092547092547092,
+      "leicester": 0.8805256869772998,
+      "brazil": 0.7589285714285714
+    },
+    "status": "ok",
+    "n_genes": 20,
+    "lambda_ratio": 0.137124087838104,
+    "path_nonzero": 20,
+    "participant": {
+      "auroc": 0.6844787644787645,
+      "auprc_ap": 0.47700403941434866,
+      "sensitivity": 0.32,
+      "specificity": 0.9459459459459459,
+      "threshold": 0.5,
+      "n": 334,
+      "positive": 75
+    },
+    "sample": {
+      "auroc": 0.6719420252177304,
+      "auprc_ap": 0.48904122163749214,
+      "sensitivity": 0.3163265306122449,
+      "specificity": 0.9394904458598726,
+      "threshold": 0.5,
+      "n": 412,
+      "positive": 98
+    },
+    "sample_probability_mean": 0.27367634473638675,
+    "sample_probability_min": 0.020759901927679666,
+    "sample_probability_max": 0.9385354422169262
+  },
+  {
+    "target": "gc6_74",
+    "training_cohorts": [
+      "acs",
+      "leicester",
+      "brazil"
+    ],
+    "method": "lasso",
+    "panel_size": 50,
+    "training_samples": 472,
+    "training_participants": 246,
+    "target_participants": 334,
+    "target_progressors": 75,
+    "status": "no_feasible_inner_cohort_candidate"
+  },
+  {
+    "target": "gc6_74",
+    "training_cohorts": [
+      "acs",
+      "leicester",
+      "brazil"
+    ],
+    "method": "elastic_net",
+    "panel_size": 5,
+    "training_samples": 472,
+    "training_participants": 246,
+    "target_participants": 334,
+    "target_progressors": 75,
+    "alpha": 0.75,
+    "C": 0.01,
+    "inner_macro_auroc": 0.7957825162126237,
+    "inner_cohort_auroc": {
+      "acs": 0.6281736281736283,
+      "leicester": 0.9020310633213859,
+      "brazil": 0.8571428571428572
+    },
+    "status": "ok",
+    "n_genes": 5,
+    "lambda_ratio": 0.643054083417572,
+    "path_nonzero": 5,
+    "participant": {
+      "auroc": 0.7039897039897038,
+      "auprc_ap": 0.4787451324423087,
+      "sensitivity": 0.09333333333333334,
+      "specificity": 0.9884169884169884,
+      "threshold": 0.5,
+      "n": 334,
+      "positive": 75
+    },
+    "sample": {
+      "auroc": 0.6822760951514364,
+      "auprc_ap": 0.49319968582909557,
+      "sensitivity": 0.10204081632653061,
+      "specificity": 0.9904458598726115,
+      "threshold": 0.5,
+      "n": 412,
+      "positive": 98
+    },
+    "sample_probability_mean": 0.1717424374635581,
+    "sample_probability_min": 0.04307222502225537,
+    "sample_probability_max": 0.7198660409984622
+  },
+  {
+    "target": "gc6_74",
+    "training_cohorts": [
+      "acs",
+      "leicester",
+      "brazil"
+    ],
+    "method": "elastic_net",
+    "panel_size": 10,
+    "training_samples": 472,
+    "training_participants": 246,
+    "target_participants": 334,
+    "target_progressors": 75,
+    "alpha": 0.5,
+    "C": 0.01,
+    "inner_macro_auroc": 0.8120526789881629,
+    "inner_cohort_auroc": {
+      "acs": 0.6805896805896806,
+      "leicester": 0.8924731182795698,
+      "brazil": 0.8630952380952381
+    },
+    "status": "ok",
+    "n_genes": 10,
+    "lambda_ratio": 0.515669268860623,
+    "path_nonzero": 11,
+    "participant": {
+      "auroc": 0.7177348777348777,
+      "auprc_ap": 0.4916553520959881,
+      "sensitivity": 0.18666666666666668,
+      "specificity": 0.972972972972973,
+      "threshold": 0.5,
+      "n": 334,
+      "positive": 75
+    },
+    "sample": {
+      "auroc": 0.6922526972572467,
+      "auprc_ap": 0.5028283977582958,
+      "sensitivity": 0.22448979591836735,
+      "specificity": 0.9745222929936306,
+      "threshold": 0.5,
+      "n": 412,
+      "positive": 98
+    },
+    "sample_probability_mean": 0.19443526930866642,
+    "sample_probability_min": 0.025673846870947196,
+    "sample_probability_max": 0.8447359668945864
+  },
+  {
+    "target": "gc6_74",
+    "training_cohorts": [
+      "acs",
+      "leicester",
+      "brazil"
+    ],
+    "method": "elastic_net",
+    "panel_size": 20,
+    "training_samples": 472,
+    "training_participants": 246,
+    "target_participants": 334,
+    "target_progressors": 75,
+    "alpha": 0.25,
+    "C": 0.01,
+    "inner_macro_auroc": 0.8411675447965771,
+    "inner_cohort_auroc": {
+      "acs": 0.7280917280917281,
+      "leicester": 0.8817204301075269,
+      "brazil": 0.9136904761904763
+    },
+    "status": "ok",
+    "n_genes": 20,
+    "lambda_ratio": 0.515669268860623,
+    "path_nonzero": 29,
+    "participant": {
+      "auroc": 0.6984813384813385,
+      "auprc_ap": 0.477830752337895,
+      "sensitivity": 0.29333333333333333,
+      "specificity": 0.9459459459459459,
+      "threshold": 0.5,
+      "n": 334,
+      "positive": 75
+    },
+    "sample": {
+      "auroc": 0.6811711945924867,
+      "auprc_ap": 0.4943330259554572,
+      "sensitivity": 0.29591836734693877,
+      "specificity": 0.9426751592356688,
+      "threshold": 0.5,
+      "n": 412,
+      "positive": 98
+    },
+    "sample_probability_mean": 0.2617107967510515,
+    "sample_probability_min": 0.028751208965231565,
+    "sample_probability_max": 0.9015928045542713
+  },
+  {
+    "target": "gc6_74",
+    "training_cohorts": [
+      "acs",
+      "leicester",
+      "brazil"
+    ],
+    "method": "elastic_net",
+    "panel_size": 50,
+    "training_samples": 472,
+    "training_participants": 246,
+    "target_participants": 334,
+    "target_progressors": 75,
+    "alpha": 0.75,
+    "C": 0.01,
+    "inner_macro_auroc": 0.8101586434919769,
+    "inner_cohort_auroc": {
+      "acs": 0.7452907452907452,
+      "leicester": 0.8518518518518517,
+      "brazil": 0.8333333333333333
+    },
+    "status": "ok",
+    "n_genes": 50,
+    "lambda_ratio": 0.0707106781186548,
+    "path_nonzero": 58,
+    "participant": {
+      "auroc": 0.7074388674388674,
+      "auprc_ap": 0.5102356783545904,
+      "sensitivity": 0.4666666666666667,
+      "specificity": 0.806949806949807,
+      "threshold": 0.5,
+      "n": 334,
+      "positive": 75
+    },
+    "sample": {
+      "auroc": 0.6917327440530352,
+      "auprc_ap": 0.5222938070702118,
+      "sensitivity": 0.47959183673469385,
+      "specificity": 0.8121019108280255,
+      "threshold": 0.5,
+      "n": 412,
+      "positive": 98
+    },
+    "sample_probability_mean": 0.385574920752292,
+    "sample_probability_min": 0.06987962582490732,
+    "sample_probability_max": 0.9707204829406836
+  },
+  {
+    "target": "leicester",
+    "training_cohorts": [
+      "acs",
+      "gc6_74",
+      "brazil"
+    ],
+    "method": "lasso",
+    "panel_size": 5,
+    "training_samples": 681,
+    "training_participants": 478,
+    "target_participants": 102,
+    "target_progressors": 9,
+    "alpha": 1.0,
+    "C": 0.01,
+    "inner_macro_auroc": 0.7810602160602161,
+    "inner_cohort_auroc": {
+      "acs": 0.7891072891072892,
+      "gc6_74": 0.7266924066924066,
+      "brazil": 0.8273809523809524
+    },
+    "status": "ok",
+    "n_genes": 5,
+    "lambda_ratio": 0.643054083417572,
+    "path_nonzero": 6,
+    "participant": {
+      "auroc": 0.9569892473118279,
+      "auprc_ap": 0.8037636827110513,
+      "sensitivity": 0.4444444444444444,
+      "specificity": 1.0,
+      "threshold": 0.5,
+      "n": 102,
+      "positive": 9
+    },
+    "sample": {
+      "auroc": 0.8669690098261527,
+      "auprc_ap": 0.5541050739357184,
+      "sensitivity": 0.35714285714285715,
+      "specificity": 0.9788359788359788,
+      "threshold": 0.5,
+      "n": 203,
+      "positive": 14
+    },
+    "sample_probability_mean": 0.20530347092367524,
+    "sample_probability_min": 0.08962795546637878,
+    "sample_probability_max": 0.7957049947815285
+  },
+  {
+    "target": "leicester",
+    "training_cohorts": [
+      "acs",
+      "gc6_74",
+      "brazil"
+    ],
+    "method": "lasso",
+    "panel_size": 10,
+    "training_samples": 681,
+    "training_participants": 478,
+    "target_participants": 102,
+    "target_progressors": 9,
+    "alpha": 1.0,
+    "C": 0.01,
+    "inner_macro_auroc": 0.73746762996763,
+    "inner_cohort_auroc": {
+      "acs": 0.7354627354627354,
+      "gc6_74": 0.7239639639639639,
+      "brazil": 0.7529761904761905
+    },
+    "status": "ok",
+    "n_genes": 10,
+    "lambda_ratio": 0.265914794847249,
+    "path_nonzero": 12,
+    "participant": {
+      "auroc": 0.9259259259259259,
+      "auprc_ap": 0.7343669250645994,
+      "sensitivity": 0.6666666666666666,
+      "specificity": 0.956989247311828,
+      "threshold": 0.5,
+      "n": 102,
+      "positive": 9
+    },
+    "sample": {
+      "auroc": 0.8673469387755102,
+      "auprc_ap": 0.5647401267012778,
+      "sensitivity": 0.5714285714285714,
+      "specificity": 0.9417989417989417,
+      "threshold": 0.5,
+      "n": 203,
+      "positive": 14
+    },
+    "sample_probability_mean": 0.30943362630372734,
+    "sample_probability_min": 0.1032679205535992,
+    "sample_probability_max": 0.9121887385282812
+  },
+  {
+    "target": "leicester",
+    "training_cohorts": [
+      "acs",
+      "gc6_74",
+      "brazil"
+    ],
+    "method": "lasso",
+    "panel_size": 20,
+    "training_samples": 681,
+    "training_participants": 478,
+    "target_participants": 102,
+    "target_progressors": 9,
+    "alpha": 1.0,
+    "C": 0.01,
+    "inner_macro_auroc": 0.7541785616785616,
+    "inner_cohort_auroc": {
+      "acs": 0.762899262899263,
+      "gc6_74": 0.7288030888030889,
+      "brazil": 0.7708333333333333
+    },
+    "status": "ok",
+    "n_genes": 20,
+    "lambda_ratio": 0.213238810504623,
+    "path_nonzero": 21,
+    "participant": {
+      "auroc": 0.9151732377538829,
+      "auprc_ap": 0.8091154601571269,
+      "sensitivity": 0.5555555555555556,
+      "specificity": 1.0,
+      "threshold": 0.5,
+      "n": 102,
+      "positive": 9
+    },
+    "sample": {
+      "auroc": 0.8658352229780801,
+      "auprc_ap": 0.6271603513200151,
+      "sensitivity": 0.5,
+      "specificity": 0.9894179894179894,
+      "threshold": 0.5,
+      "n": 203,
+      "positive": 14
+    },
+    "sample_probability_mean": 0.24072961932968923,
+    "sample_probability_min": 0.047677402179440644,
+    "sample_probability_max": 0.9046536777157054
+  },
+  {
+    "target": "leicester",
+    "training_cohorts": [
+      "acs",
+      "gc6_74",
+      "brazil"
+    ],
+    "method": "lasso",
+    "panel_size": 50,
+    "training_samples": 681,
+    "training_participants": 478,
+    "target_participants": 102,
+    "target_progressors": 9,
+    "alpha": 1.0,
+    "C": 0.01,
+    "inner_macro_auroc": 0.7193006318006318,
+    "inner_cohort_auroc": {
+      "acs": 0.7325962325962326,
+      "gc6_74": 0.7199485199485198,
+      "brazil": 0.7053571428571428
+    },
+    "status": "ok",
+    "n_genes": 50,
+    "lambda_ratio": 0.109960701505628,
+    "path_nonzero": 61,
+    "participant": {
+      "auroc": 0.8984468339307048,
+      "auprc_ap": 0.7587205387205387,
+      "sensitivity": 0.6666666666666666,
+      "specificity": 1.0,
+      "threshold": 0.5,
+      "n": 102,
+      "positive": 9
+    },
+    "sample": {
+      "auroc": 0.8843537414965987,
+      "auprc_ap": 0.7107150081479868,
+      "sensitivity": 0.6428571428571429,
+      "specificity": 0.9947089947089947,
+      "threshold": 0.5,
+      "n": 203,
+      "positive": 14
+    },
+    "sample_probability_mean": 0.23707662471679766,
+    "sample_probability_min": 0.03693413588077247,
+    "sample_probability_max": 0.93173698381837
+  },
+  {
+    "target": "leicester",
+    "training_cohorts": [
+      "acs",
+      "gc6_74",
+      "brazil"
+    ],
+    "method": "elastic_net",
+    "panel_size": 5,
+    "training_samples": 681,
+    "training_participants": 478,
+    "target_participants": 102,
+    "target_progressors": 9,
+    "alpha": 0.5,
+    "C": 0.01,
+    "inner_macro_auroc": 0.7943299793299793,
+    "inner_cohort_auroc": {
+      "acs": 0.7932022932022932,
+      "gc6_74": 0.7266924066924066,
+      "brazil": 0.8630952380952381
+    },
+    "status": "ok",
+    "n_genes": 5,
+    "lambda_ratio": 0.801906530349748,
+    "path_nonzero": 6,
+    "participant": {
+      "auroc": 0.9581839904420548,
+      "auprc_ap": 0.7933946228063875,
+      "sensitivity": 0.4444444444444444,
+      "specificity": 1.0,
+      "threshold": 0.5,
+      "n": 102,
+      "positive": 9
+    },
+    "sample": {
+      "auroc": 0.8745275888133031,
+      "auprc_ap": 0.55737682600815,
+      "sensitivity": 0.35714285714285715,
+      "specificity": 0.9788359788359788,
+      "threshold": 0.5,
+      "n": 203,
+      "positive": 14
+    },
+    "sample_probability_mean": 0.20038799193929238,
+    "sample_probability_min": 0.08653523070566688,
+    "sample_probability_max": 0.791977167311656
+  },
+  {
+    "target": "leicester",
+    "training_cohorts": [
+      "acs",
+      "gc6_74",
+      "brazil"
+    ],
+    "method": "elastic_net",
+    "panel_size": 10,
+    "training_samples": 681,
+    "training_participants": 478,
+    "target_participants": 102,
+    "target_progressors": 9,
+    "alpha": 0.5,
+    "C": 0.01,
+    "inner_macro_auroc": 0.8371734721734722,
+    "inner_cohort_auroc": {
+      "acs": 0.8161343161343161,
+      "gc6_74": 0.7251480051480051,
+      "brazil": 0.9702380952380952
+    },
+    "status": "ok",
+    "n_genes": 10,
+    "lambda_ratio": 0.413518554200014,
+    "path_nonzero": 11,
+    "participant": {
+      "auroc": 0.9235364396654719,
+      "auprc_ap": 0.7782347282347284,
+      "sensitivity": 0.4444444444444444,
+      "specificity": 1.0,
+      "threshold": 0.5,
+      "n": 102,
+      "positive": 9
+    },
+    "sample": {
+      "auroc": 0.8696145124716553,
+      "auprc_ap": 0.5708423138779055,
+      "sensitivity": 0.35714285714285715,
+      "specificity": 0.9841269841269841,
+      "threshold": 0.5,
+      "n": 203,
+      "positive": 14
+    },
+    "sample_probability_mean": 0.1964462664233518,
+    "sample_probability_min": 0.06372964476560973,
+    "sample_probability_max": 0.861737985896419
+  },
+  {
+    "target": "leicester",
+    "training_cohorts": [
+      "acs",
+      "gc6_74",
+      "brazil"
+    ],
+    "method": "elastic_net",
+    "panel_size": 20,
+    "training_samples": 681,
+    "training_participants": 478,
+    "target_participants": 102,
+    "target_progressors": 9,
+    "alpha": 0.25,
+    "C": 0.01,
+    "inner_macro_auroc": 0.8070142545142546,
+    "inner_cohort_auroc": {
+      "acs": 0.825962325962326,
+      "gc6_74": 0.729009009009009,
+      "brazil": 0.8660714285714285
+    },
+    "status": "ok",
+    "n_genes": 20,
+    "lambda_ratio": 0.413518554200014,
+    "path_nonzero": 22,
+    "participant": {
+      "auroc": 0.9342891278375149,
+      "auprc_ap": 0.7862745098039217,
+      "sensitivity": 0.5555555555555556,
+      "specificity": 0.978494623655914,
+      "threshold": 0.5,
+      "n": 102,
+      "positive": 9
+    },
+    "sample": {
+      "auroc": 0.8779289493575207,
+      "auprc_ap": 0.5841625466859227,
+      "sensitivity": 0.5714285714285714,
+      "specificity": 0.9576719576719577,
+      "threshold": 0.5,
+      "n": 203,
+      "positive": 14
+    },
+    "sample_probability_mean": 0.273242110681342,
+    "sample_probability_min": 0.09010737943693624,
+    "sample_probability_max": 0.9180806552772189
+  },
+  {
+    "target": "leicester",
+    "training_cohorts": [
+      "acs",
+      "gc6_74",
+      "brazil"
+    ],
+    "method": "elastic_net",
+    "panel_size": 50,
+    "training_samples": 681,
+    "training_participants": 478,
+    "target_participants": 102,
+    "target_progressors": 9,
+    "alpha": 0.1,
+    "C": 0.01,
+    "inner_macro_auroc": 0.7881686556686557,
+    "inner_cohort_auroc": {
+      "acs": 0.773955773955774,
+      "gc6_74": 0.7244787644787645,
+      "brazil": 0.8660714285714286
+    },
+    "status": "ok",
+    "n_genes": 50,
+    "lambda_ratio": 0.331603229033777,
+    "path_nonzero": 61,
+    "participant": {
+      "auroc": 0.9271206690561529,
+      "auprc_ap": 0.7740740740740741,
+      "sensitivity": 0.7777777777777778,
+      "specificity": 0.946236559139785,
+      "threshold": 0.5,
+      "n": 102,
+      "positive": 9
+    },
+    "sample": {
+      "auroc": 0.8813303099017384,
+      "auprc_ap": 0.576044368055304,
+      "sensitivity": 0.7142857142857143,
+      "specificity": 0.9259259259259259,
+      "threshold": 0.5,
+      "n": 203,
+      "positive": 14
+    },
+    "sample_probability_mean": 0.31687577272084516,
+    "sample_probability_min": 0.0768816901661434,
+    "sample_probability_max": 0.952062378636531
+  },
+  {
+    "target": "brazil",
+    "training_cohorts": [
+      "acs",
+      "gc6_74",
+      "leicester"
+    ],
+    "method": "lasso",
+    "panel_size": 5,
+    "training_samples": 847,
+    "training_participants": 543,
+    "target_participants": 37,
+    "target_progressors": 16,
+    "alpha": 1.0,
+    "C": 0.01,
+    "inner_macro_auroc": 0.7983503458772275,
+    "inner_cohort_auroc": {
+      "acs": 0.7551187551187551,
+      "gc6_74": 0.6877220077220078,
+      "leicester": 0.9522102747909199
+    },
+    "status": "ok",
+    "n_genes": 5,
+    "lambda_ratio": 0.515669268860623,
+    "path_nonzero": 5,
+    "participant": {
+      "auroc": 0.9404761904761905,
+      "auprc_ap": 0.9437983891108891,
+      "sensitivity": 0.8125,
+      "specificity": 0.9047619047619048,
+      "threshold": 0.5,
+      "n": 37,
+      "positive": 16
+    },
+    "sample": {
+      "auroc": 0.9404761904761905,
+      "auprc_ap": 0.9437983891108891,
+      "sensitivity": 0.8125,
+      "specificity": 0.9047619047619048,
+      "threshold": 0.5,
+      "n": 37,
+      "positive": 16
+    },
+    "sample_probability_mean": 0.465419130703361,
+    "sample_probability_min": 0.09225840592042063,
+    "sample_probability_max": 0.9945540455593576
+  },
+  {
+    "target": "brazil",
+    "training_cohorts": [
+      "acs",
+      "gc6_74",
+      "leicester"
+    ],
+    "method": "lasso",
+    "panel_size": 10,
+    "training_samples": 847,
+    "training_participants": 543,
+    "target_participants": 37,
+    "target_progressors": 16,
+    "alpha": 1.0,
+    "C": 0.01,
+    "inner_macro_auroc": 0.7894332287880674,
+    "inner_cohort_auroc": {
+      "acs": 0.78992628992629,
+      "gc6_74": 0.6536422136422135,
+      "leicester": 0.924731182795699
+    },
+    "status": "ok",
+    "n_genes": 10,
+    "lambda_ratio": 0.331603229033777,
+    "path_nonzero": 12,
+    "participant": {
+      "auroc": 0.9285714285714285,
+      "auprc_ap": 0.9435470779220779,
+      "sensitivity": 0.125,
+      "specificity": 1.0,
+      "threshold": 0.5,
+      "n": 37,
+      "positive": 16
+    },
+    "sample": {
+      "auroc": 0.9285714285714285,
+      "auprc_ap": 0.9435470779220779,
+      "sensitivity": 0.125,
+      "specificity": 1.0,
+      "threshold": 0.5,
+      "n": 37,
+      "positive": 16
+    },
+    "sample_probability_mean": 0.13108768767905454,
+    "sample_probability_min": 0.0017561195905972896,
+    "sample_probability_max": 0.9771796671602061
+  },
+  {
+    "target": "brazil",
+    "training_cohorts": [
+      "acs",
+      "gc6_74",
+      "leicester"
+    ],
+    "method": "lasso",
+    "panel_size": 20,
+    "training_samples": 847,
+    "training_participants": 543,
+    "target_participants": 37,
+    "target_progressors": 16,
+    "alpha": 1.0,
+    "C": 0.01,
+    "inner_macro_auroc": 0.7945880358783585,
+    "inner_cohort_auroc": {
+      "acs": 0.7919737919737919,
+      "gc6_74": 0.6634749034749037,
+      "leicester": 0.9283154121863799
+    },
+    "status": "ok",
+    "n_genes": 20,
+    "lambda_ratio": 0.213238810504623,
+    "path_nonzero": 33,
+    "participant": {
+      "auroc": 0.8303571428571428,
+      "auprc_ap": 0.8378812361349126,
+      "sensitivity": 0.6875,
+      "specificity": 0.7619047619047619,
+      "threshold": 0.5,
+      "n": 37,
+      "positive": 16
+    },
+    "sample": {
+      "auroc": 0.8303571428571428,
+      "auprc_ap": 0.8378812361349126,
+      "sensitivity": 0.6875,
+      "specificity": 0.7619047619047619,
+      "threshold": 0.5,
+      "n": 37,
+      "positive": 16
+    },
+    "sample_probability_mean": 0.46164404304863743,
+    "sample_probability_min": 0.0006969754472218825,
+    "sample_probability_max": 0.9992855956129681
+  },
+  {
+    "target": "brazil",
+    "training_cohorts": [
+      "acs",
+      "gc6_74",
+      "leicester"
+    ],
+    "method": "lasso",
+    "panel_size": 50,
+    "training_samples": 847,
+    "training_participants": 543,
+    "target_participants": 37,
+    "target_progressors": 16,
+    "alpha": 1.0,
+    "C": 0.01,
+    "inner_macro_auroc": 0.79542423026294,
+    "inner_cohort_auroc": {
+      "acs": 0.7436527436527437,
+      "gc6_74": 0.6892149292149292,
+      "leicester": 0.953405017921147
+    },
+    "status": "ok",
+    "n_genes": 50,
+    "lambda_ratio": 0.137124087838104,
+    "path_nonzero": 73,
+    "participant": {
+      "auroc": 0.5089285714285714,
+      "auprc_ap": 0.5479138643314574,
+      "sensitivity": 0.25,
+      "specificity": 0.7619047619047619,
+      "threshold": 0.5,
+      "n": 37,
+      "positive": 16
+    },
+    "sample": {
+      "auroc": 0.5089285714285714,
+      "auprc_ap": 0.5479138643314574,
+      "sensitivity": 0.25,
+      "specificity": 0.7619047619047619,
+      "threshold": 0.5,
+      "n": 37,
+      "positive": 16
+    },
+    "sample_probability_mean": 0.24143288654165232,
+    "sample_probability_min": 1.0930072999347593e-05,
+    "sample_probability_max": 0.999935861227844
+  },
+  {
+    "target": "brazil",
+    "training_cohorts": [
+      "acs",
+      "gc6_74",
+      "leicester"
+    ],
+    "method": "elastic_net",
+    "panel_size": 5,
+    "training_samples": 847,
+    "training_participants": 543,
+    "target_participants": 37,
+    "target_progressors": 16,
+    "alpha": 0.5,
+    "C": 0.01,
+    "inner_macro_auroc": 0.8179526712860046,
+    "inner_cohort_auroc": {
+      "acs": 0.7870597870597871,
+      "gc6_74": 0.7038352638352638,
+      "leicester": 0.962962962962963
+    },
+    "status": "ok",
+    "n_genes": 5,
+    "lambda_ratio": 0.643054083417572,
+    "path_nonzero": 6,
+    "participant": {
+      "auroc": 0.8601190476190477,
+      "auprc_ap": 0.869812091503268,
+      "sensitivity": 1.0,
+      "specificity": 0.09523809523809523,
+      "threshold": 0.5,
+      "n": 37,
+      "positive": 16
+    },
+    "sample": {
+      "auroc": 0.8601190476190477,
+      "auprc_ap": 0.869812091503268,
+      "sensitivity": 1.0,
+      "specificity": 0.09523809523809523,
+      "threshold": 0.5,
+      "n": 37,
+      "positive": 16
+    },
+    "sample_probability_mean": 0.786303011044129,
+    "sample_probability_min": 0.4341207957763792,
+    "sample_probability_max": 0.998079919914198
+  },
+  {
+    "target": "brazil",
+    "training_cohorts": [
+      "acs",
+      "gc6_74",
+      "leicester"
+    ],
+    "method": "elastic_net",
+    "panel_size": 10,
+    "training_samples": 847,
+    "training_participants": 543,
+    "target_participants": 37,
+    "target_progressors": 16,
+    "alpha": 0.1,
+    "C": 0.01,
+    "inner_macro_auroc": 0.8247318761297256,
+    "inner_cohort_auroc": {
+      "acs": 0.8259623259623261,
+      "gc6_74": 0.6888545688545689,
+      "leicester": 0.959378733572282
+    },
+    "status": "ok",
+    "n_genes": 10,
+    "lambda_ratio": 0.643054083417572,
+    "path_nonzero": 22,
+    "participant": {
+      "auroc": 0.8839285714285714,
+      "auprc_ap": 0.8894396979439549,
+      "sensitivity": 1.0,
+      "specificity": 0.09523809523809523,
+      "threshold": 0.5,
+      "n": 37,
+      "positive": 16
+    },
+    "sample": {
+      "auroc": 0.8839285714285714,
+      "auprc_ap": 0.8894396979439549,
+      "sensitivity": 1.0,
+      "specificity": 0.09523809523809523,
+      "threshold": 0.5,
+      "n": 37,
+      "positive": 16
+    },
+    "sample_probability_mean": 0.7859652059268472,
+    "sample_probability_min": 0.4592738225256932,
+    "sample_probability_max": 0.9981720256398989
+  },
+  {
+    "target": "brazil",
+    "training_cohorts": [
+      "acs",
+      "gc6_74",
+      "leicester"
+    ],
+    "method": "elastic_net",
+    "panel_size": 20,
+    "training_samples": 847,
+    "training_participants": 543,
+    "target_participants": 37,
+    "target_progressors": 16,
+    "alpha": 0.1,
+    "C": 0.01,
+    "inner_macro_auroc": 0.8167687335429271,
+    "inner_cohort_auroc": {
+      "acs": 0.7956592956592956,
+      "gc6_74": 0.6976576576576577,
+      "leicester": 0.956989247311828
+    },
+    "status": "ok",
+    "n_genes": 20,
+    "lambda_ratio": 0.643054083417572,
+    "path_nonzero": 22,
+    "participant": {
+      "auroc": 0.9494047619047619,
+      "auprc_ap": 0.9415309873949579,
+      "sensitivity": 0.3125,
+      "specificity": 1.0,
+      "threshold": 0.5,
+      "n": 37,
+      "positive": 16
+    },
+    "sample": {
+      "auroc": 0.9494047619047619,
+      "auprc_ap": 0.9415309873949579,
+      "sensitivity": 0.3125,
+      "specificity": 1.0,
+      "threshold": 0.5,
+      "n": 37,
+      "positive": 16
+    },
+    "sample_probability_mean": 0.23477427829369815,
+    "sample_probability_min": 0.010044708662709116,
+    "sample_probability_max": 0.9843512749098298
+  },
+  {
+    "target": "brazil",
+    "training_cohorts": [
+      "acs",
+      "gc6_74",
+      "leicester"
+    ],
+    "method": "elastic_net",
+    "panel_size": 50,
+    "training_samples": 847,
+    "training_participants": 543,
+    "target_participants": 37,
+    "target_progressors": 16,
+    "alpha": 0.25,
+    "C": 0.01,
+    "inner_macro_auroc": 0.8012378975819835,
+    "inner_cohort_auroc": {
+      "acs": 0.7665847665847665,
+      "gc6_74": 0.6932818532818533,
+      "leicester": 0.9438470728793309
+    },
+    "status": "ok",
+    "n_genes": 50,
+    "lambda_ratio": 0.265914794847249,
+    "path_nonzero": 50,
+    "participant": {
+      "auroc": 0.7172619047619049,
+      "auprc_ap": 0.7008476687894791,
+      "sensitivity": 0.4375,
+      "specificity": 0.9047619047619048,
+      "threshold": 0.5,
+      "n": 37,
+      "positive": 16
+    },
+    "sample": {
+      "auroc": 0.7172619047619049,
+      "auprc_ap": 0.7008476687894791,
+      "sensitivity": 0.4375,
+      "specificity": 0.9047619047619048,
+      "threshold": 0.5,
+      "n": 37,
+      "positive": 16
+    },
+    "sample_probability_mean": 0.3148269074422142,
+    "sample_probability_min": 0.0008019402272675816,
+    "sample_probability_max": 0.9835898542436012
+  }
+]
