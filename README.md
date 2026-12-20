@@ -39,7 +39,23 @@ Alternatively, see [the Colab runner](notebooks/01_Preprocessing.ipynb). Files d
 - [Preprocessing audit](results/preprocessing_audit.json): aggregate results and checksums from the team's Colab run.
 - [Common gene IDs](datasets/common_genes.txt): exact feature universe from that run.
 
-The initial coursework focuses on four methods: LASSO, elastic net, limma and random forest importance. The [shared evaluation protocol](benchmark/README.md), participant-stratified nested validation splits and metric utilities are implemented. See [the split validation report](results/benchmark_validation.json) (infrastructure checks only). Native glmnet results and the matched-panel, directed-transfer, gene-stability, and [pooled leave-one-cohort-out](benchmark/LOCO.md) evaluation code are available. Pooled LOCO was run for both glmnet methods; integration of limma and random forest, uncertainty estimates and biological validation remain pending. The results are provisional and not clinical predictions.
+## Evaluation and current status
+
+The initial coursework focuses on four methods: LASSO, elastic net, limma, and random forest importance. The [shared evaluation protocol](benchmark/README.md), participant-stratified nested validation splits, metric utilities, shared ridge classifier (`benchmark/matched_classifier.py`), and gene-scoring runner (`benchmark/scoring_runner.py`) are implemented. See [the split validation report](results/benchmark_validation.json) (infrastructure checks only).
+
+All four methods are implemented for within-cohort [matched-panel](benchmark/MATCHED_PANEL.md) (`k = 5, 10, 20, 50`), [directed cross-cohort transfer](benchmark/CROSS_COHORT.md), and [pooled leave-one-cohort-out](benchmark/LOCO.md) validation:
+
+- **LASSO and elastic net** (R `glmnet`): see [models/glmnet/README.md](models/glmnet/README.md) (native results in `results/native/`).
+- **limma** (weighted Bioconductor `limma`, `|t|` moderated t-statistic): see [models/limma/limma.md](models/limma/limma.md) or [the limma Colab runner](notebooks/02_Limma_Benchmark.ipynb).
+- **Random forest importance** (weighted `scikit-learn` `RandomForestClassifier`, 1,000 trees, MDI): see [models/random-forest/random-forest.md](models/random-forest/random-forest.md) or [the Random Forest Colab runner](notebooks/03_RandomForest_Benchmark.ipynb).
+
+Run synthetic unit tests after cloning:
+
+```bash
+python -m unittest discover -s tests -p "test_*.py" -v
+```
+
+Uncertainty estimates, biological validation, and full four-method stability/statistical synthesis remain pending. The results are provisional and not clinical predictions.
 
 ## License
 
