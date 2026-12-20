@@ -1,16 +1,23 @@
-# Candidate environment; solve and smoke-test before final submission.
-# R/limma exact versions from the scoring notebook still need verification.
+# Linux-64 reproduction environment. R source packages are installed separately
+# by scripts/install_r_packages.sh using exact versions and SHA-256 checksums.
 name: tb-biomarker-benchmark
 channels:
   - conda-forge
-  - bioconda
 dependencies:
   - python=3.13.18
   - pip
   - git
-  - r-base=4.6
-  - r-glmnet=5.2
-  - bioconductor-limma
+  - r-base=4.6.2
+  - r-matrix
+  - r-foreach
+  - r-shape
+  - r-rcpp
+  - r-rcppeigen
+  - r-survival
+  - r-biocmanager
+  - cxx-compiler
+  - fortran-compiler
+  - make
   - pip:
       - pandas==2.2.3
       - numpy==2.4.6

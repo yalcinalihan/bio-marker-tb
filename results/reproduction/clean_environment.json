@@ -1,0 +1,12 @@
+{
+  "python": "3.13.18",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "scikit-learn": "1.6.1",
+  "scipy": "1.16.3",
+  "openpyxl": "3.1.5",
+  "R_packages": "R version 4.6.2 (2026-10-29) \nglmnet 5.2 \nlimma 4.0.1",
+  "git_commit": "b80ccc46e08f60c12b60bbdb273b977a468c1cbe",
+  "git_worktree_dirty": false
+}

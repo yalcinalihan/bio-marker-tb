@@ -24,11 +24,12 @@ The three larger gzip matrices are stored as binary parts to accommodate the upl
 
 ## Reproduce preprocessing
 
-The observed Colab environment was Python 3.13.18, pandas 2.2.3, NumPy 2.4.6, and openpyxl 3.1.5. The Conda specification records these versions; solving that environment has not yet been tested.
+The observed Colab environment was Python 3.13.18, pandas 2.2.3, NumPy 2.4.6, and openpyxl 3.1.5. The tested Linux-64 Conda specification retains these versions. Two R packages are installed from verified source archives because the original all-Conda specification did not solve.
 
 ```bash
-conda env create -f environment.yml
+CONDA_CHANNEL_PRIORITY=strict conda env create -f environment.yml
 conda activate tb-biomarker-benchmark
+bash scripts/install_r_packages.sh
 python datasets/download_data.py --output-dir data/raw
 python datasets/preprocess.py --input-dir data/raw --output-dir data/processed_local
 python datasets/export_public.py --input-dir data/processed_local --output-dir data/processed
@@ -41,9 +42,21 @@ Alternatively, see [the Colab runner](notebooks/01_Preprocessing.ipynb). Files d
 
 ## Reproduce the full benchmark
 
-From a fresh clone, create the candidate Conda environment above. The solver and exact scoring-run limma version are not yet verified. Record the actual installed versions; do not substitute package versions silently.
+From a fresh clone, create the Conda environment and install the pinned R source packages as above. The original all-Conda specification was unsatisfiable: `r-glmnet=5.2` was absent from the channel and available `bioconductor-limma` builds did not support R 4.6. The replacement uses Conda R 4.6.2 and source-installed glmnet 5.2, limma 4.0.1 and statmod 1.5.3. This is a verified clean Linux-64 installation; the exact version used in the earlier limma scoring notebook remains unconfirmed. See [reproduction record](manuscript/Clean_Conda_Reproduction.md).
+
+For an exact Linux-64 Conda package/build manifest and pinned pip dependency versions, alternatively use:
 
 ```bash
+conda create --name tb-biomarker-benchmark --file conda-linux-64.lock.txt
+conda activate tb-biomarker-benchmark
+python -m pip install -r requirements-lock-linux-64.txt
+bash scripts/install_r_packages.sh
+```
+
+The explicit lock is Linux-64 only; a different platform needs a separate build and validation. The R installer verifies SHA-256 for each source archive before compiling. Set thread limits to prevent nested BLAS thread oversubscription (random forest retains its configured parallel tree fitting).
+
+```bash
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONNOUSERSITE=1
 # Verify packages, matrix checksums, participant splits, and unit tests
 python run_benchmark.py --output results_reproduction_check --validate-only
 
@@ -83,7 +96,7 @@ Run synthetic unit tests after cloning:
 python -m unittest discover -s tests -p "test_*.py" -v
 ```
 
-Four-method stability tables have been calculated from committed gene lists. Paired inference has completed on all 59 feasible within-cohort configurations: 81 pairwise AUROC tests, nine nominal p-values below 0.05, and none below 0.05 after Holm correction. See results/inference/. Biological validation and clean Conda installation remain pending. The results are provisional and not clinical predictions.
+Four-method stability tables have been calculated from committed gene lists. Paired inference has completed on all 59 feasible within-cohort configurations: 81 pairwise AUROC tests, nine nominal p-values below 0.05, and none below 0.05 after Holm correction. See results/inference/. Biological validation remains pending; the clean Conda installation and input/split checks passed, with full model reproduction in progress. The results are provisional and not clinical predictions.
 
 ## License
 
