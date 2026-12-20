@@ -1,0 +1,2498 @@
+[
+  {
+    "method": "limma",
+    "panel_size": 5,
+    "complete": true,
+    "folds": [
+      {
+        "fold": 0,
+        "status": "ok",
+        "C": 10.0,
+        "inner_auroc": 0.834419817470665,
+        "n_genes": 5,
+        "participant": {
+          "auroc": 0.9047619047619049,
+          "auprc_ap": 0.8353741496598639,
+          "sensitivity": 0.7142857142857143,
+          "specificity": 0.8666666666666667,
+          "threshold": 0.5,
+          "n": 22,
+          "positive": 7
+        },
+        "sample": {
+          "auroc": 0.9018567639257296,
+          "auprc_ap": 0.8044735179350564,
+          "sensitivity": 0.5384615384615384,
+          "specificity": 0.9310344827586207,
+          "threshold": 0.5,
+          "n": 42,
+          "positive": 13
+        }
+      },
+      {
+        "fold": 1,
+        "status": "ok",
+        "C": 10.0,
+        "inner_auroc": 0.8305084745762712,
+        "n_genes": 5,
+        "participant": {
+          "auroc": 0.6857142857142858,
+          "auprc_ap": 0.7126984126984126,
+          "sensitivity": 0.5714285714285714,
+          "specificity": 0.8666666666666667,
+          "threshold": 0.5,
+          "n": 22,
+          "positive": 7
+        },
+        "sample": {
+          "auroc": 0.733974358974359,
+          "auprc_ap": 0.6169055209496385,
+          "sensitivity": 0.625,
+          "specificity": 0.8205128205128205,
+          "threshold": 0.5,
+          "n": 55,
+          "positive": 16
+        }
+      },
+      {
+        "fold": 2,
+        "status": "ok",
+        "C": 10.0,
+        "inner_auroc": 0.8102564102564103,
+        "n_genes": 5,
+        "participant": {
+          "auroc": 0.7959183673469388,
+          "auprc_ap": 0.7290293040293041,
+          "sensitivity": 0.5714285714285714,
+          "specificity": 0.9285714285714286,
+          "threshold": 0.5,
+          "n": 21,
+          "positive": 7
+        },
+        "sample": {
+          "auroc": 0.7161458333333333,
+          "auprc_ap": 0.45565962424515055,
+          "sensitivity": 0.5,
+          "specificity": 0.78125,
+          "threshold": 0.5,
+          "n": 44,
+          "positive": 12
+        }
+      },
+      {
+        "fold": 3,
+        "status": "ok",
+        "C": 0.01,
+        "inner_auroc": 0.682360326428123,
+        "n_genes": 5,
+        "participant": {
+          "auroc": 0.9444444444444445,
+          "auprc_ap": 0.9242424242424242,
+          "sensitivity": 0.5,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 21,
+          "positive": 6
+        },
+        "sample": {
+          "auroc": 0.9206349206349206,
+          "auprc_ap": 0.8614645418993244,
+          "sensitivity": 0.42857142857142855,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 50,
+          "positive": 14
+        }
+      },
+      {
+        "fold": 4,
+        "status": "ok",
+        "C": 0.1,
+        "inner_auroc": 0.887005649717514,
+        "n_genes": 5,
+        "participant": {
+          "auroc": 0.6888888888888889,
+          "auprc_ap": 0.44373219373219375,
+          "sensitivity": 0.5,
+          "specificity": 0.8666666666666667,
+          "threshold": 0.5,
+          "n": 21,
+          "positive": 6
+        },
+        "sample": {
+          "auroc": 0.603030303030303,
+          "auprc_ap": 0.40030238595254075,
+          "sensitivity": 0.2727272727272727,
+          "specificity": 0.8333333333333334,
+          "threshold": 0.5,
+          "n": 41,
+          "positive": 11
+        }
+      }
+    ],
+    "completed_folds": 5,
+    "pooled_participant": {
+      "auroc": 0.7850122850122849,
+      "auprc_ap": 0.6839641185508369,
+      "sensitivity": 0.5757575757575758,
+      "specificity": 0.9054054054054054,
+      "threshold": 0.5,
+      "n": 107,
+      "positive": 33
+    },
+    "pooled_sample": {
+      "auroc": 0.7599488864549105,
+      "auprc_ap": 0.5641836385319311,
+      "sensitivity": 0.48484848484848486,
+      "specificity": 0.8734939759036144,
+      "threshold": 0.5,
+      "n": 232,
+      "positive": 66
+    },
+    "mean_fold_auroc": 0.8039455782312925,
+    "sd_fold_auroc": 0.11956690544373735,
+    "mean_pairwise_jaccard": 0.38690476190476186,
+    "cohort": "acs",
+    "ranking_runtime_s": 8.219
+  },
+  {
+    "method": "limma",
+    "panel_size": 10,
+    "complete": true,
+    "folds": [
+      {
+        "fold": 0,
+        "status": "ok",
+        "C": 1.0,
+        "inner_auroc": 0.8533246414602348,
+        "n_genes": 10,
+        "participant": {
+          "auroc": 0.8476190476190476,
+          "auprc_ap": 0.8332438238453275,
+          "sensitivity": 0.5714285714285714,
+          "specificity": 0.8666666666666667,
+          "threshold": 0.5,
+          "n": 22,
+          "positive": 7
+        },
+        "sample": {
+          "auroc": 0.870026525198939,
+          "auprc_ap": 0.8008843534763266,
+          "sensitivity": 0.5384615384615384,
+          "specificity": 0.9310344827586207,
+          "threshold": 0.5,
+          "n": 42,
+          "positive": 13
+        }
+      },
+      {
+        "fold": 1,
+        "status": "ok",
+        "C": 0.01,
+        "inner_auroc": 0.7985658409387224,
+        "n_genes": 10,
+        "participant": {
+          "auroc": 0.7047619047619048,
+          "auprc_ap": 0.6678804855275444,
+          "sensitivity": 0.42857142857142855,
+          "specificity": 0.9333333333333333,
+          "threshold": 0.5,
+          "n": 22,
+          "positive": 7
+        },
+        "sample": {
+          "auroc": 0.8028846153846154,
+          "auprc_ap": 0.6766935060314447,
+          "sensitivity": 0.4375,
+          "specificity": 0.8974358974358975,
+          "threshold": 0.5,
+          "n": 55,
+          "positive": 16
+        }
+      },
+      {
+        "fold": 2,
+        "status": "ok",
+        "C": 0.01,
+        "inner_auroc": 0.7608974358974359,
+        "n_genes": 10,
+        "participant": {
+          "auroc": 0.8979591836734694,
+          "auprc_ap": 0.8210884353741497,
+          "sensitivity": 0.14285714285714285,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 21,
+          "positive": 7
+        },
+        "sample": {
+          "auroc": 0.7942708333333333,
+          "auprc_ap": 0.5060094957724268,
+          "sensitivity": 0.16666666666666666,
+          "specificity": 0.875,
+          "threshold": 0.5,
+          "n": 44,
+          "positive": 12
+        }
+      },
+      {
+        "fold": 3,
+        "status": "ok",
+        "C": 0.01,
+        "inner_auroc": 0.6986817325800376,
+        "n_genes": 10,
+        "participant": {
+          "auroc": 0.9444444444444445,
+          "auprc_ap": 0.9242424242424242,
+          "sensitivity": 0.5,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 21,
+          "positive": 6
+        },
+        "sample": {
+          "auroc": 0.8908730158730159,
+          "auprc_ap": 0.824079524972382,
+          "sensitivity": 0.5714285714285714,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 50,
+          "positive": 14
+        }
+      },
+      {
+        "fold": 4,
+        "status": "ok",
+        "C": 0.01,
+        "inner_auroc": 0.8731952291274324,
+        "n_genes": 10,
+        "participant": {
+          "auroc": 0.7555555555555555,
+          "auprc_ap": 0.7060185185185185,
+          "sensitivity": 0.5,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 21,
+          "positive": 6
+        },
+        "sample": {
+          "auroc": 0.6484848484848486,
+          "auprc_ap": 0.44192042590761016,
+          "sensitivity": 0.2727272727272727,
+          "specificity": 0.8333333333333334,
+          "threshold": 0.5,
+          "n": 41,
+          "positive": 11
+        }
+      }
+    ],
+    "completed_folds": 5,
+    "pooled_participant": {
+      "auroc": 0.8239148239148238,
+      "auprc_ap": 0.7481356286778249,
+      "sensitivity": 0.42424242424242425,
+      "specificity": 0.9594594594594594,
+      "threshold": 0.5,
+      "n": 107,
+      "positive": 33
+    },
+    "pooled_sample": {
+      "auroc": 0.8022088353413654,
+      "auprc_ap": 0.6345679159339842,
+      "sensitivity": 0.4090909090909091,
+      "specificity": 0.9096385542168675,
+      "threshold": 0.5,
+      "n": 232,
+      "positive": 66
+    },
+    "mean_fold_auroc": 0.8300680272108844,
+    "sd_fold_auroc": 0.09906177998825436,
+    "mean_pairwise_jaccard": 0.616017316017316,
+    "cohort": "acs",
+    "ranking_runtime_s": 8.219
+  },
+  {
+    "method": "limma",
+    "panel_size": 20,
+    "complete": true,
+    "folds": [
+      {
+        "fold": 0,
+        "status": "ok",
+        "C": 0.01,
+        "inner_auroc": 0.8298565840938722,
+        "n_genes": 20,
+        "participant": {
+          "auroc": 0.9047619047619049,
+          "auprc_ap": 0.7687074829931972,
+          "sensitivity": 0.42857142857142855,
+          "specificity": 0.9333333333333333,
+          "threshold": 0.5,
+          "n": 22,
+          "positive": 7
+        },
+        "sample": {
+          "auroc": 0.870026525198939,
+          "auprc_ap": 0.7667246029704222,
+          "sensitivity": 0.38461538461538464,
+          "specificity": 0.9655172413793104,
+          "threshold": 0.5,
+          "n": 42,
+          "positive": 13
+        }
+      },
+      {
+        "fold": 1,
+        "status": "ok",
+        "C": 0.01,
+        "inner_auroc": 0.7992177314211212,
+        "n_genes": 20,
+        "participant": {
+          "auroc": 0.7142857142857144,
+          "auprc_ap": 0.7107142857142856,
+          "sensitivity": 0.42857142857142855,
+          "specificity": 0.9333333333333333,
+          "threshold": 0.5,
+          "n": 22,
+          "positive": 7
+        },
+        "sample": {
+          "auroc": 0.8076923076923077,
+          "auprc_ap": 0.6912993839778863,
+          "sensitivity": 0.5,
+          "specificity": 0.8717948717948718,
+          "threshold": 0.5,
+          "n": 55,
+          "positive": 16
+        }
+      },
+      {
+        "fold": 2,
+        "status": "ok",
+        "C": 0.01,
+        "inner_auroc": 0.7410256410256411,
+        "n_genes": 20,
+        "participant": {
+          "auroc": 0.836734693877551,
+          "auprc_ap": 0.7977022977022976,
+          "sensitivity": 0.14285714285714285,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 21,
+          "positive": 7
+        },
+        "sample": {
+          "auroc": 0.7526041666666667,
+          "auprc_ap": 0.4639997942523518,
+          "sensitivity": 0.16666666666666666,
+          "specificity": 0.875,
+          "threshold": 0.5,
+          "n": 44,
+          "positive": 12
+        }
+      },
+      {
+        "fold": 3,
+        "status": "ok",
+        "C": 0.01,
+        "inner_auroc": 0.7005649717514123,
+        "n_genes": 20,
+        "participant": {
+          "auroc": 0.9222222222222223,
+          "auprc_ap": 0.8708333333333333,
+          "sensitivity": 0.5,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 21,
+          "positive": 6
+        },
+        "sample": {
+          "auroc": 0.8849206349206349,
+          "auprc_ap": 0.8148500731044046,
+          "sensitivity": 0.5714285714285714,
+          "specificity": 0.9722222222222222,
+          "threshold": 0.5,
+          "n": 50,
+          "positive": 14
+        }
+      },
+      {
+        "fold": 4,
+        "status": "ok",
+        "C": 0.01,
+        "inner_auroc": 0.8675455116133082,
+        "n_genes": 20,
+        "participant": {
+          "auroc": 0.6666666666666666,
+          "auprc_ap": 0.6028961292119187,
+          "sensitivity": 0.3333333333333333,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 21,
+          "positive": 6
+        },
+        "sample": {
+          "auroc": 0.593939393939394,
+          "auprc_ap": 0.4166168286717822,
+          "sensitivity": 0.18181818181818182,
+          "specificity": 0.8333333333333334,
+          "threshold": 0.5,
+          "n": 41,
+          "positive": 11
+        }
+      }
+    ],
+    "completed_folds": 5,
+    "pooled_participant": {
+      "auroc": 0.8104013104013105,
+      "auprc_ap": 0.7192645968684488,
+      "sensitivity": 0.36363636363636365,
+      "specificity": 0.972972972972973,
+      "threshold": 0.5,
+      "n": 107,
+      "positive": 33
+    },
+    "pooled_sample": {
+      "auroc": 0.7872398685651697,
+      "auprc_ap": 0.599176155861011,
+      "sensitivity": 0.3787878787878788,
+      "specificity": 0.9036144578313253,
+      "threshold": 0.5,
+      "n": 232,
+      "positive": 66
+    },
+    "mean_fold_auroc": 0.8089342403628119,
+    "sd_fold_auroc": 0.11400480179310823,
+    "mean_pairwise_jaccard": 0.5144810744810745,
+    "cohort": "acs",
+    "ranking_runtime_s": 8.219
+  },
+  {
+    "method": "limma",
+    "panel_size": 50,
+    "complete": true,
+    "folds": [
+      {
+        "fold": 0,
+        "status": "ok",
+        "C": 0.01,
+        "inner_auroc": 0.8161668839634941,
+        "n_genes": 50,
+        "participant": {
+          "auroc": 0.8380952380952381,
+          "auprc_ap": 0.7121598639455782,
+          "sensitivity": 0.42857142857142855,
+          "specificity": 0.9333333333333333,
+          "threshold": 0.5,
+          "n": 22,
+          "positive": 7
+        },
+        "sample": {
+          "auroc": 0.7427055702917772,
+          "auprc_ap": 0.6533247813578802,
+          "sensitivity": 0.3076923076923077,
+          "specificity": 0.9655172413793104,
+          "threshold": 0.5,
+          "n": 42,
+          "positive": 13
+        }
+      },
+      {
+        "fold": 1,
+        "status": "ok",
+        "C": 0.01,
+        "inner_auroc": 0.8057366362451108,
+        "n_genes": 50,
+        "participant": {
+          "auroc": 0.7238095238095238,
+          "auprc_ap": 0.7484126984126984,
+          "sensitivity": 0.5714285714285714,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 22,
+          "positive": 7
+        },
+        "sample": {
+          "auroc": 0.8060897435897436,
+          "auprc_ap": 0.6585262011664759,
+          "sensitivity": 0.625,
+          "specificity": 0.8717948717948718,
+          "threshold": 0.5,
+          "n": 55,
+          "positive": 16
+        }
+      },
+      {
+        "fold": 2,
+        "status": "ok",
+        "C": 0.01,
+        "inner_auroc": 0.7448717948717949,
+        "n_genes": 50,
+        "participant": {
+          "auroc": 0.7959183673469388,
+          "auprc_ap": 0.7744588744588745,
+          "sensitivity": 0.42857142857142855,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 21,
+          "positive": 7
+        },
+        "sample": {
+          "auroc": 0.75,
+          "auprc_ap": 0.514556013349873,
+          "sensitivity": 0.4166666666666667,
+          "specificity": 0.875,
+          "threshold": 0.5,
+          "n": 44,
+          "positive": 12
+        }
+      },
+      {
+        "fold": 3,
+        "status": "ok",
+        "C": 0.01,
+        "inner_auroc": 0.6704331450094161,
+        "n_genes": 50,
+        "participant": {
+          "auroc": 0.8333333333333333,
+          "auprc_ap": 0.7797008547008547,
+          "sensitivity": 0.5,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 21,
+          "positive": 6
+        },
+        "sample": {
+          "auroc": 0.8015873015873016,
+          "auprc_ap": 0.7223531844499587,
+          "sensitivity": 0.5714285714285714,
+          "specificity": 0.9166666666666666,
+          "threshold": 0.5,
+          "n": 50,
+          "positive": 14
+        }
+      },
+      {
+        "fold": 4,
+        "status": "ok",
+        "C": 0.01,
+        "inner_auroc": 0.8298807281858128,
+        "n_genes": 50,
+        "participant": {
+          "auroc": 0.7,
+          "auprc_ap": 0.6430555555555555,
+          "sensitivity": 0.5,
+          "specificity": 0.9333333333333333,
+          "threshold": 0.5,
+          "n": 21,
+          "positive": 6
+        },
+        "sample": {
+          "auroc": 0.6696969696969697,
+          "auprc_ap": 0.4660539177856665,
+          "sensitivity": 0.45454545454545453,
+          "specificity": 0.8333333333333334,
+          "threshold": 0.5,
+          "n": 41,
+          "positive": 11
+        }
+      }
+    ],
+    "completed_folds": 5,
+    "pooled_participant": {
+      "auroc": 0.7735462735462736,
+      "auprc_ap": 0.7206371512788028,
+      "sensitivity": 0.48484848484848486,
+      "specificity": 0.972972972972973,
+      "threshold": 0.5,
+      "n": 107,
+      "positive": 33
+    },
+    "pooled_sample": {
+      "auroc": 0.7562066447608616,
+      "auprc_ap": 0.5684706737607883,
+      "sensitivity": 0.48484848484848486,
+      "specificity": 0.891566265060241,
+      "threshold": 0.5,
+      "n": 232,
+      "positive": 66
+    },
+    "mean_fold_auroc": 0.7782312925170067,
+    "sd_fold_auroc": 0.06327444890413789,
+    "mean_pairwise_jaccard": 0.37368498123808014,
+    "cohort": "acs",
+    "ranking_runtime_s": 8.219
+  },
+  {
+    "method": "limma",
+    "panel_size": 5,
+    "complete": true,
+    "folds": [
+      {
+        "fold": 0,
+        "status": "ok",
+        "C": 0.01,
+        "inner_auroc": 0.735024154589372,
+        "n_genes": 5,
+        "participant": {
+          "auroc": 0.6923076923076922,
+          "auprc_ap": 0.40851217164211695,
+          "sensitivity": 0.2,
+          "specificity": 0.9423076923076923,
+          "threshold": 0.5,
+          "n": 67,
+          "positive": 15
+        },
+        "sample": {
+          "auroc": 0.6832298136645962,
+          "auprc_ap": 0.4901220847938934,
+          "sensitivity": 0.2608695652173913,
+          "specificity": 0.9365079365079365,
+          "threshold": 0.5,
+          "n": 86,
+          "positive": 23
+        }
+      },
+      {
+        "fold": 1,
+        "status": "ok",
+        "C": 0.01,
+        "inner_auroc": 0.7253623188405798,
+        "n_genes": 5,
+        "participant": {
+          "auroc": 0.7653846153846153,
+          "auprc_ap": 0.5074257622240815,
+          "sensitivity": 0.2,
+          "specificity": 0.9615384615384616,
+          "threshold": 0.5,
+          "n": 67,
+          "positive": 15
+        },
+        "sample": {
+          "auroc": 0.6380952380952382,
+          "auprc_ap": 0.4817648574394163,
+          "sensitivity": 0.19047619047619047,
+          "specificity": 0.9666666666666667,
+          "threshold": 0.5,
+          "n": 81,
+          "positive": 21
+        }
+      },
+      {
+        "fold": 2,
+        "status": "ok",
+        "C": 0.01,
+        "inner_auroc": 0.7312399355877617,
+        "n_genes": 5,
+        "participant": {
+          "auroc": 0.658974358974359,
+          "auprc_ap": 0.4791810342224425,
+          "sensitivity": 0.06666666666666667,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 67,
+          "positive": 15
+        },
+        "sample": {
+          "auroc": 0.6763285024154589,
+          "auprc_ap": 0.44957411051900864,
+          "sensitivity": 0.1111111111111111,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 87,
+          "positive": 18
+        }
+      },
+      {
+        "fold": 3,
+        "status": "ok",
+        "C": 0.01,
+        "inner_auroc": 0.6422705314009662,
+        "n_genes": 5,
+        "participant": {
+          "auroc": 0.8064102564102564,
+          "auprc_ap": 0.5836035229138677,
+          "sensitivity": 0.2,
+          "specificity": 0.9423076923076923,
+          "threshold": 0.5,
+          "n": 67,
+          "positive": 15
+        },
+        "sample": {
+          "auroc": 0.7864406779661016,
+          "auprc_ap": 0.6353571513590177,
+          "sensitivity": 0.35,
+          "specificity": 0.9491525423728814,
+          "threshold": 0.5,
+          "n": 79,
+          "positive": 20
+        }
+      },
+      {
+        "fold": 4,
+        "status": "ok",
+        "C": 1.0,
+        "inner_auroc": 0.6838942307692307,
+        "n_genes": 5,
+        "participant": {
+          "auroc": 0.7856209150326797,
+          "auprc_ap": 0.5716514533987872,
+          "sensitivity": 0.4666666666666667,
+          "specificity": 0.9411764705882353,
+          "threshold": 0.5,
+          "n": 66,
+          "positive": 15
+        },
+        "sample": {
+          "auroc": 0.7767857142857143,
+          "auprc_ap": 0.5372133292851239,
+          "sensitivity": 0.4375,
+          "specificity": 0.9523809523809523,
+          "threshold": 0.5,
+          "n": 79,
+          "positive": 16
+        }
+      }
+    ],
+    "completed_folds": 5,
+    "pooled_participant": {
+      "auroc": 0.7386357786357787,
+      "auprc_ap": 0.4906874636471121,
+      "sensitivity": 0.22666666666666666,
+      "specificity": 0.9575289575289575,
+      "threshold": 0.5,
+      "n": 334,
+      "positive": 75
+    },
+    "pooled_sample": {
+      "auroc": 0.7109710126088652,
+      "auprc_ap": 0.5007832754079526,
+      "sensitivity": 0.2653061224489796,
+      "specificity": 0.9617834394904459,
+      "threshold": 0.5,
+      "n": 412,
+      "positive": 98
+    },
+    "mean_fold_auroc": 0.7417395676219204,
+    "sd_fold_auroc": 0.06316753316023484,
+    "mean_pairwise_jaccard": 0.35317460317460314,
+    "cohort": "gc6_74",
+    "ranking_runtime_s": 11.912
+  },
+  {
+    "method": "limma",
+    "panel_size": 10,
+    "complete": true,
+    "folds": [
+      {
+        "fold": 0,
+        "status": "ok",
+        "C": 0.1,
+        "inner_auroc": 0.7496779388083736,
+        "n_genes": 10,
+        "participant": {
+          "auroc": 0.6974358974358974,
+          "auprc_ap": 0.41138908678394664,
+          "sensitivity": 0.26666666666666666,
+          "specificity": 0.9423076923076923,
+          "threshold": 0.5,
+          "n": 67,
+          "positive": 15
+        },
+        "sample": {
+          "auroc": 0.6991028295376122,
+          "auprc_ap": 0.4962528418265945,
+          "sensitivity": 0.391304347826087,
+          "specificity": 0.9047619047619048,
+          "threshold": 0.5,
+          "n": 86,
+          "positive": 23
+        }
+      },
+      {
+        "fold": 1,
+        "status": "ok",
+        "C": 0.1,
+        "inner_auroc": 0.7272946859903381,
+        "n_genes": 10,
+        "participant": {
+          "auroc": 0.7910256410256411,
+          "auprc_ap": 0.5429648911334936,
+          "sensitivity": 0.26666666666666666,
+          "specificity": 0.9423076923076923,
+          "threshold": 0.5,
+          "n": 67,
+          "positive": 15
+        },
+        "sample": {
+          "auroc": 0.6873015873015873,
+          "auprc_ap": 0.5197801774841313,
+          "sensitivity": 0.23809523809523808,
+          "specificity": 0.95,
+          "threshold": 0.5,
+          "n": 81,
+          "positive": 21
+        }
+      },
+      {
+        "fold": 2,
+        "status": "ok",
+        "C": 0.01,
+        "inner_auroc": 0.7173913043478262,
+        "n_genes": 10,
+        "participant": {
+          "auroc": 0.7384615384615385,
+          "auprc_ap": 0.5298088385142609,
+          "sensitivity": 0.06666666666666667,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 67,
+          "positive": 15
+        },
+        "sample": {
+          "auroc": 0.7407407407407407,
+          "auprc_ap": 0.4599233780953532,
+          "sensitivity": 0.1111111111111111,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 87,
+          "positive": 18
+        }
+      },
+      {
+        "fold": 3,
+        "status": "ok",
+        "C": 10.0,
+        "inner_auroc": 0.6469404186795491,
+        "n_genes": 10,
+        "participant": {
+          "auroc": 0.7576923076923077,
+          "auprc_ap": 0.515655447960149,
+          "sensitivity": 0.3333333333333333,
+          "specificity": 0.9615384615384616,
+          "threshold": 0.5,
+          "n": 67,
+          "positive": 15
+        },
+        "sample": {
+          "auroc": 0.7932203389830509,
+          "auprc_ap": 0.6060491507615721,
+          "sensitivity": 0.35,
+          "specificity": 0.9661016949152542,
+          "threshold": 0.5,
+          "n": 79,
+          "positive": 20
+        }
+      },
+      {
+        "fold": 4,
+        "status": "ok",
+        "C": 1.0,
+        "inner_auroc": 0.6971955128205128,
+        "n_genes": 10,
+        "participant": {
+          "auroc": 0.7594771241830065,
+          "auprc_ap": 0.5474286408293068,
+          "sensitivity": 0.3333333333333333,
+          "specificity": 0.9215686274509803,
+          "threshold": 0.5,
+          "n": 66,
+          "positive": 15
+        },
+        "sample": {
+          "auroc": 0.7589285714285714,
+          "auprc_ap": 0.5223042193677969,
+          "sensitivity": 0.3125,
+          "specificity": 0.9365079365079365,
+          "threshold": 0.5,
+          "n": 79,
+          "positive": 16
+        }
+      }
+    ],
+    "completed_folds": 5,
+    "pooled_participant": {
+      "auroc": 0.7452252252252253,
+      "auprc_ap": 0.4640313764271757,
+      "sensitivity": 0.25333333333333335,
+      "specificity": 0.9536679536679536,
+      "threshold": 0.5,
+      "n": 334,
+      "positive": 75
+    },
+    "pooled_sample": {
+      "auroc": 0.7273820356167946,
+      "auprc_ap": 0.4894151676446971,
+      "sensitivity": 0.2857142857142857,
+      "specificity": 0.9522292993630573,
+      "threshold": 0.5,
+      "n": 412,
+      "positive": 98
+    },
+    "mean_fold_auroc": 0.7488185017596782,
+    "sd_fold_auroc": 0.03435561083928892,
+    "mean_pairwise_jaccard": 0.37673992673992673,
+    "cohort": "gc6_74",
+    "ranking_runtime_s": 11.912
+  },
+  {
+    "method": "limma",
+    "panel_size": 20,
+    "complete": true,
+    "folds": [
+      {
+        "fold": 0,
+        "status": "ok",
+        "C": 0.1,
+        "inner_auroc": 0.7517713365539452,
+        "n_genes": 20,
+        "participant": {
+          "auroc": 0.7384615384615385,
+          "auprc_ap": 0.5211249253041733,
+          "sensitivity": 0.26666666666666666,
+          "specificity": 0.9423076923076923,
+          "threshold": 0.5,
+          "n": 67,
+          "positive": 15
+        },
+        "sample": {
+          "auroc": 0.728088336783989,
+          "auprc_ap": 0.577670075275413,
+          "sensitivity": 0.43478260869565216,
+          "specificity": 0.9206349206349206,
+          "threshold": 0.5,
+          "n": 86,
+          "positive": 23
+        }
+      },
+      {
+        "fold": 1,
+        "status": "ok",
+        "C": 0.1,
+        "inner_auroc": 0.7284219001610306,
+        "n_genes": 20,
+        "participant": {
+          "auroc": 0.7948717948717949,
+          "auprc_ap": 0.5540596953875951,
+          "sensitivity": 0.26666666666666666,
+          "specificity": 0.9423076923076923,
+          "threshold": 0.5,
+          "n": 67,
+          "positive": 15
+        },
+        "sample": {
+          "auroc": 0.7111111111111111,
+          "auprc_ap": 0.542721003753353,
+          "sensitivity": 0.23809523809523808,
+          "specificity": 0.9333333333333333,
+          "threshold": 0.5,
+          "n": 81,
+          "positive": 21
+        }
+      },
+      {
+        "fold": 2,
+        "status": "ok",
+        "C": 0.01,
+        "inner_auroc": 0.7130434782608694,
+        "n_genes": 20,
+        "participant": {
+          "auroc": 0.7602564102564102,
+          "auprc_ap": 0.5353945520174422,
+          "sensitivity": 0.13333333333333333,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 67,
+          "positive": 15
+        },
+        "sample": {
+          "auroc": 0.7423510466988729,
+          "auprc_ap": 0.46925849386831375,
+          "sensitivity": 0.1111111111111111,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 87,
+          "positive": 18
+        }
+      },
+      {
+        "fold": 3,
+        "status": "ok",
+        "C": 100.0,
+        "inner_auroc": 0.6561996779388084,
+        "n_genes": 20,
+        "participant": {
+          "auroc": 0.7051282051282051,
+          "auprc_ap": 0.49560351958302773,
+          "sensitivity": 0.4,
+          "specificity": 0.9615384615384616,
+          "threshold": 0.5,
+          "n": 67,
+          "positive": 15
+        },
+        "sample": {
+          "auroc": 0.7593220338983051,
+          "auprc_ap": 0.5950463546265802,
+          "sensitivity": 0.35,
+          "specificity": 0.9491525423728814,
+          "threshold": 0.5,
+          "n": 79,
+          "positive": 20
+        }
+      },
+      {
+        "fold": 4,
+        "status": "ok",
+        "C": 0.1,
+        "inner_auroc": 0.6774839743589743,
+        "n_genes": 20,
+        "participant": {
+          "auroc": 0.7529411764705882,
+          "auprc_ap": 0.5392049262793944,
+          "sensitivity": 0.4,
+          "specificity": 0.9607843137254902,
+          "threshold": 0.5,
+          "n": 66,
+          "positive": 15
+        },
+        "sample": {
+          "auroc": 0.7559523809523809,
+          "auprc_ap": 0.5217708468076971,
+          "sensitivity": 0.375,
+          "specificity": 0.9682539682539683,
+          "threshold": 0.5,
+          "n": 79,
+          "positive": 16
+        }
+      }
+    ],
+    "completed_folds": 5,
+    "pooled_participant": {
+      "auroc": 0.7457400257400256,
+      "auprc_ap": 0.49088223037258044,
+      "sensitivity": 0.29333333333333333,
+      "specificity": 0.9613899613899614,
+      "threshold": 0.5,
+      "n": 334,
+      "positive": 75
+    },
+    "pooled_sample": {
+      "auroc": 0.732191602755752,
+      "auprc_ap": 0.5189689251862082,
+      "sensitivity": 0.30612244897959184,
+      "specificity": 0.9554140127388535,
+      "threshold": 0.5,
+      "n": 412,
+      "positive": 98
+    },
+    "mean_fold_auroc": 0.7503318250377073,
+    "sd_fold_auroc": 0.032685570118204034,
+    "mean_pairwise_jaccard": 0.36821296282920307,
+    "cohort": "gc6_74",
+    "ranking_runtime_s": 11.912
+  },
+  {
+    "method": "limma",
+    "panel_size": 50,
+    "complete": true,
+    "folds": [
+      {
+        "fold": 0,
+        "status": "ok",
+        "C": 0.1,
+        "inner_auroc": 0.7486312399355878,
+        "n_genes": 50,
+        "participant": {
+          "auroc": 0.7307692307692308,
+          "auprc_ap": 0.5113335323680152,
+          "sensitivity": 0.3333333333333333,
+          "specificity": 0.9423076923076923,
+          "threshold": 0.5,
+          "n": 67,
+          "positive": 15
+        },
+        "sample": {
+          "auroc": 0.7170462387853691,
+          "auprc_ap": 0.5507103900011973,
+          "sensitivity": 0.391304347826087,
+          "specificity": 0.9206349206349206,
+          "threshold": 0.5,
+          "n": 86,
+          "positive": 23
+        }
+      },
+      {
+        "fold": 1,
+        "status": "ok",
+        "C": 0.1,
+        "inner_auroc": 0.7323671497584542,
+        "n_genes": 50,
+        "participant": {
+          "auroc": 0.8141025641025641,
+          "auprc_ap": 0.5770037469288213,
+          "sensitivity": 0.3333333333333333,
+          "specificity": 0.9423076923076923,
+          "threshold": 0.5,
+          "n": 67,
+          "positive": 15
+        },
+        "sample": {
+          "auroc": 0.7428571428571429,
+          "auprc_ap": 0.5587129236445063,
+          "sensitivity": 0.23809523809523808,
+          "specificity": 0.9333333333333333,
+          "threshold": 0.5,
+          "n": 81,
+          "positive": 21
+        }
+      },
+      {
+        "fold": 2,
+        "status": "ok",
+        "C": 0.1,
+        "inner_auroc": 0.711916264090177,
+        "n_genes": 50,
+        "participant": {
+          "auroc": 0.7551282051282051,
+          "auprc_ap": 0.5514372658039752,
+          "sensitivity": 0.26666666666666666,
+          "specificity": 0.9807692307692307,
+          "threshold": 0.5,
+          "n": 67,
+          "positive": 15
+        },
+        "sample": {
+          "auroc": 0.7246376811594202,
+          "auprc_ap": 0.44544377109905253,
+          "sensitivity": 0.2222222222222222,
+          "specificity": 0.9420289855072463,
+          "threshold": 0.5,
+          "n": 87,
+          "positive": 18
+        }
+      },
+      {
+        "fold": 3,
+        "status": "ok",
+        "C": 0.01,
+        "inner_auroc": 0.6748792270531401,
+        "n_genes": 50,
+        "participant": {
+          "auroc": 0.7564102564102564,
+          "auprc_ap": 0.5457762248173178,
+          "sensitivity": 0.3333333333333333,
+          "specificity": 0.9615384615384616,
+          "threshold": 0.5,
+          "n": 67,
+          "positive": 15
+        },
+        "sample": {
+          "auroc": 0.7966101694915254,
+          "auprc_ap": 0.6538007338213148,
+          "sensitivity": 0.35,
+          "specificity": 0.9661016949152542,
+          "threshold": 0.5,
+          "n": 79,
+          "positive": 20
+        }
+      },
+      {
+        "fold": 4,
+        "status": "ok",
+        "C": 0.1,
+        "inner_auroc": 0.6814102564102563,
+        "n_genes": 50,
+        "participant": {
+          "auroc": 0.7333333333333334,
+          "auprc_ap": 0.5107537470580948,
+          "sensitivity": 0.3333333333333333,
+          "specificity": 0.9607843137254902,
+          "threshold": 0.5,
+          "n": 66,
+          "positive": 15
+        },
+        "sample": {
+          "auroc": 0.7291666666666667,
+          "auprc_ap": 0.5042759091619928,
+          "sensitivity": 0.3125,
+          "specificity": 0.9682539682539683,
+          "threshold": 0.5,
+          "n": 79,
+          "positive": 16
+        }
+      }
+    ],
+    "completed_folds": 5,
+    "pooled_participant": {
+      "auroc": 0.7553153153153153,
+      "auprc_ap": 0.5107586027284909,
+      "sensitivity": 0.32,
+      "specificity": 0.9575289575289575,
+      "threshold": 0.5,
+      "n": 334,
+      "positive": 75
+    },
+    "pooled_sample": {
+      "auroc": 0.7348238658520734,
+      "auprc_ap": 0.5125124794792106,
+      "sensitivity": 0.30612244897959184,
+      "specificity": 0.945859872611465,
+      "threshold": 0.5,
+      "n": 412,
+      "positive": 98
+    },
+    "mean_fold_auroc": 0.7579487179487179,
+    "sd_fold_auroc": 0.03357163340325073,
+    "mean_pairwise_jaccard": 0.3218342281717895,
+    "cohort": "gc6_74",
+    "ranking_runtime_s": 11.912
+  },
+  {
+    "method": "limma",
+    "panel_size": 5,
+    "complete": true,
+    "folds": [
+      {
+        "fold": 0,
+        "status": "ok",
+        "C": 0.1,
+        "inner_auroc": 0.9324324324324325,
+        "n_genes": 5,
+        "participant": {
+          "auroc": 0.8947368421052632,
+          "auprc_ap": 0.6666666666666666,
+          "sensitivity": 0.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 21,
+          "positive": 2
+        },
+        "sample": {
+          "auroc": 0.9411764705882353,
+          "auprc_ap": 0.5317460317460317,
+          "sensitivity": 0.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 37,
+          "positive": 3
+        }
+      },
+      {
+        "fold": 1,
+        "status": "ok",
+        "C": 0.1,
+        "inner_auroc": 0.7316602316602316,
+        "n_genes": 5,
+        "participant": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 0.5,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 21,
+          "positive": 2
+        },
+        "sample": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 0.5,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 42,
+          "positive": 2
+        }
+      },
+      {
+        "fold": 2,
+        "status": "ok",
+        "C": 0.01,
+        "inner_auroc": 0.8819047619047619,
+        "n_genes": 5,
+        "participant": {
+          "auroc": 0.75,
+          "auprc_ap": 0.5909090909090909,
+          "sensitivity": 0.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 20,
+          "positive": 2
+        },
+        "sample": {
+          "auroc": 0.6647727272727273,
+          "auprc_ap": 0.21458333333333332,
+          "sensitivity": 0.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 48,
+          "positive": 4
+        }
+      },
+      {
+        "fold": 3,
+        "status": "ok",
+        "C": 0.01,
+        "inner_auroc": 0.8476190476190476,
+        "n_genes": 5,
+        "participant": {
+          "auroc": 0.9722222222222222,
+          "auprc_ap": 0.8333333333333333,
+          "sensitivity": 0.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 20,
+          "positive": 2
+        },
+        "sample": {
+          "auroc": 0.6756756756756757,
+          "auprc_ap": 0.43272357723577237,
+          "sensitivity": 0.25,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 41,
+          "positive": 4
+        }
+      },
+      {
+        "fold": 4,
+        "status": "ok",
+        "C": 0.01,
+        "inner_auroc": 0.8631756756756757,
+        "n_genes": 5,
+        "participant": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 0.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 20,
+          "positive": 1
+        },
+        "sample": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 0.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 35,
+          "positive": 1
+        }
+      }
+    ],
+    "completed_folds": 5,
+    "pooled_participant": {
+      "auroc": 0.9187574671445639,
+      "auprc_ap": 0.7610856735856737,
+      "sensitivity": 0.1111111111111111,
+      "specificity": 1.0,
+      "threshold": 0.5,
+      "n": 102,
+      "positive": 9
+    },
+    "pooled_sample": {
+      "auroc": 0.8299319727891156,
+      "auprc_ap": 0.47851918079831607,
+      "sensitivity": 0.14285714285714285,
+      "specificity": 1.0,
+      "threshold": 0.5,
+      "n": 203,
+      "positive": 14
+    },
+    "mean_fold_auroc": 0.923391812865497,
+    "sd_fold_auroc": 0.10607528655166198,
+    "mean_pairwise_jaccard": 0.31746031746031744,
+    "cohort": "leicester",
+    "ranking_runtime_s": 6.88
+  },
+  {
+    "method": "limma",
+    "panel_size": 10,
+    "complete": true,
+    "folds": [
+      {
+        "fold": 0,
+        "status": "ok",
+        "C": 1.0,
+        "inner_auroc": 0.9401544401544402,
+        "n_genes": 10,
+        "participant": {
+          "auroc": 0.9473684210526316,
+          "auprc_ap": 0.75,
+          "sensitivity": 0.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 21,
+          "positive": 2
+        },
+        "sample": {
+          "auroc": 0.9607843137254902,
+          "auprc_ap": 0.5888888888888889,
+          "sensitivity": 0.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 37,
+          "positive": 3
+        }
+      },
+      {
+        "fold": 1,
+        "status": "ok",
+        "C": 0.1,
+        "inner_auroc": 0.6718146718146718,
+        "n_genes": 10,
+        "participant": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 0.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 21,
+          "positive": 2
+        },
+        "sample": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 0.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 42,
+          "positive": 2
+        }
+      },
+      {
+        "fold": 2,
+        "status": "ok",
+        "C": 0.01,
+        "inner_auroc": 0.9219047619047619,
+        "n_genes": 10,
+        "participant": {
+          "auroc": 0.8055555555555556,
+          "auprc_ap": 0.6111111111111112,
+          "sensitivity": 0.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 20,
+          "positive": 2
+        },
+        "sample": {
+          "auroc": 0.7215909090909091,
+          "auprc_ap": 0.23839841539332202,
+          "sensitivity": 0.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 48,
+          "positive": 4
+        }
+      },
+      {
+        "fold": 3,
+        "status": "ok",
+        "C": 100.0,
+        "inner_auroc": 0.8742857142857143,
+        "n_genes": 10,
+        "participant": {
+          "auroc": 0.9722222222222222,
+          "auprc_ap": 0.8333333333333333,
+          "sensitivity": 0.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 20,
+          "positive": 2
+        },
+        "sample": {
+          "auroc": 0.5608108108108107,
+          "auprc_ap": 0.4660569105691057,
+          "sensitivity": 0.25,
+          "specificity": 0.972972972972973,
+          "threshold": 0.5,
+          "n": 41,
+          "positive": 4
+        }
+      },
+      {
+        "fold": 4,
+        "status": "ok",
+        "C": 0.01,
+        "inner_auroc": 0.856418918918919,
+        "n_genes": 10,
+        "participant": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 20,
+          "positive": 1
+        },
+        "sample": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 35,
+          "positive": 1
+        }
+      }
+    ],
+    "completed_folds": 5,
+    "pooled_participant": {
+      "auroc": 0.9498207885304659,
+      "auprc_ap": 0.7939794347840325,
+      "sensitivity": 0.1111111111111111,
+      "specificity": 1.0,
+      "threshold": 0.5,
+      "n": 102,
+      "positive": 9
+    },
+    "pooled_sample": {
+      "auroc": 0.792517006802721,
+      "auprc_ap": 0.4508055546556162,
+      "sensitivity": 0.14285714285714285,
+      "specificity": 0.9947089947089947,
+      "threshold": 0.5,
+      "n": 203,
+      "positive": 14
+    },
+    "mean_fold_auroc": 0.9450292397660819,
+    "sd_fold_auroc": 0.08099599930335871,
+    "mean_pairwise_jaccard": 0.3021708683473389,
+    "cohort": "leicester",
+    "ranking_runtime_s": 6.88
+  },
+  {
+    "method": "limma",
+    "panel_size": 20,
+    "complete": true,
+    "folds": [
+      {
+        "fold": 0,
+        "status": "ok",
+        "C": 0.1,
+        "inner_auroc": 0.9633204633204633,
+        "n_genes": 20,
+        "participant": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 0.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 21,
+          "positive": 2
+        },
+        "sample": {
+          "auroc": 0.9705882352941176,
+          "auprc_ap": 0.6388888888888888,
+          "sensitivity": 0.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 37,
+          "positive": 3
+        }
+      },
+      {
+        "fold": 1,
+        "status": "ok",
+        "C": 0.01,
+        "inner_auroc": 0.6911196911196911,
+        "n_genes": 20,
+        "participant": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 0.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 21,
+          "positive": 2
+        },
+        "sample": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 0.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 42,
+          "positive": 2
+        }
+      },
+      {
+        "fold": 2,
+        "status": "ok",
+        "C": 0.01,
+        "inner_auroc": 0.9276190476190476,
+        "n_genes": 20,
+        "participant": {
+          "auroc": 0.7777777777777778,
+          "auprc_ap": 0.6,
+          "sensitivity": 0.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 20,
+          "positive": 2
+        },
+        "sample": {
+          "auroc": 0.7784090909090908,
+          "auprc_ap": 0.432579185520362,
+          "sensitivity": 0.25,
+          "specificity": 0.9772727272727273,
+          "threshold": 0.5,
+          "n": 48,
+          "positive": 4
+        }
+      },
+      {
+        "fold": 3,
+        "status": "ok",
+        "C": 100.0,
+        "inner_auroc": 0.878095238095238,
+        "n_genes": 20,
+        "participant": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 0.5,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 20,
+          "positive": 2
+        },
+        "sample": {
+          "auroc": 0.5472972972972973,
+          "auprc_ap": 0.46439393939393936,
+          "sensitivity": 0.5,
+          "specificity": 0.972972972972973,
+          "threshold": 0.5,
+          "n": 41,
+          "positive": 4
+        }
+      },
+      {
+        "fold": 4,
+        "status": "ok",
+        "C": 0.1,
+        "inner_auroc": 0.9206081081081081,
+        "n_genes": 20,
+        "participant": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 20,
+          "positive": 1
+        },
+        "sample": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 35,
+          "positive": 1
+        }
+      }
+    ],
+    "completed_folds": 5,
+    "pooled_participant": {
+      "auroc": 0.943847072879331,
+      "auprc_ap": 0.7989203778677463,
+      "sensitivity": 0.2222222222222222,
+      "specificity": 1.0,
+      "threshold": 0.5,
+      "n": 102,
+      "positive": 9
+    },
+    "pooled_sample": {
+      "auroc": 0.7966742252456539,
+      "auprc_ap": 0.48714451330860964,
+      "sensitivity": 0.2857142857142857,
+      "specificity": 0.9894179894179894,
+      "threshold": 0.5,
+      "n": 203,
+      "positive": 14
+    },
+    "mean_fold_auroc": 0.9555555555555555,
+    "sd_fold_auroc": 0.09938079899999065,
+    "mean_pairwise_jaccard": 0.3797462949854496,
+    "cohort": "leicester",
+    "ranking_runtime_s": 6.88
+  },
+  {
+    "method": "limma",
+    "panel_size": 50,
+    "complete": true,
+    "folds": [
+      {
+        "fold": 0,
+        "status": "ok",
+        "C": 100.0,
+        "inner_auroc": 0.9691119691119692,
+        "n_genes": 50,
+        "participant": {
+          "auroc": 0.5,
+          "auprc_ap": 0.18055555555555555,
+          "sensitivity": 0.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 21,
+          "positive": 2
+        },
+        "sample": {
+          "auroc": 0.6470588235294117,
+          "auprc_ap": 0.18097643097643096,
+          "sensitivity": 0.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 37,
+          "positive": 3
+        }
+      },
+      {
+        "fold": 1,
+        "status": "ok",
+        "C": 0.1,
+        "inner_auroc": 0.7355212355212355,
+        "n_genes": 50,
+        "participant": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 21,
+          "positive": 2
+        },
+        "sample": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 42,
+          "positive": 2
+        }
+      },
+      {
+        "fold": 2,
+        "status": "ok",
+        "C": 0.01,
+        "inner_auroc": 0.9428571428571428,
+        "n_genes": 50,
+        "participant": {
+          "auroc": 0.8333333333333334,
+          "auprc_ap": 0.625,
+          "sensitivity": 0.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 20,
+          "positive": 2
+        },
+        "sample": {
+          "auroc": 0.8295454545454546,
+          "auprc_ap": 0.47467320261437906,
+          "sensitivity": 0.25,
+          "specificity": 0.9772727272727273,
+          "threshold": 0.5,
+          "n": 48,
+          "positive": 4
+        }
+      },
+      {
+        "fold": 3,
+        "status": "ok",
+        "C": 0.1,
+        "inner_auroc": 0.8933333333333333,
+        "n_genes": 50,
+        "participant": {
+          "auroc": 0.9166666666666667,
+          "auprc_ap": 0.7,
+          "sensitivity": 0.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 20,
+          "positive": 2
+        },
+        "sample": {
+          "auroc": 0.6554054054054054,
+          "auprc_ap": 0.3977443609022556,
+          "sensitivity": 0.25,
+          "specificity": 0.972972972972973,
+          "threshold": 0.5,
+          "n": 41,
+          "positive": 4
+        }
+      },
+      {
+        "fold": 4,
+        "status": "ok",
+        "C": 0.1,
+        "inner_auroc": 0.9341216216216216,
+        "n_genes": 50,
+        "participant": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 20,
+          "positive": 1
+        },
+        "sample": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 35,
+          "positive": 1
+        }
+      }
+    ],
+    "completed_folds": 5,
+    "pooled_participant": {
+      "auroc": 0.7718040621266428,
+      "auprc_ap": 0.6334612473265708,
+      "sensitivity": 0.3333333333333333,
+      "specificity": 1.0,
+      "threshold": 0.5,
+      "n": 102,
+      "positive": 9
+    },
+    "pooled_sample": {
+      "auroc": 0.6855631141345426,
+      "auprc_ap": 0.42989306688020473,
+      "sensitivity": 0.35714285714285715,
+      "specificity": 0.9894179894179894,
+      "threshold": 0.5,
+      "n": 203,
+      "positive": 14
+    },
+    "mean_fold_auroc": 0.85,
+    "sd_fold_auroc": 0.20749832663314555,
+    "mean_pairwise_jaccard": 0.39081670396556395,
+    "cohort": "leicester",
+    "ranking_runtime_s": 6.88
+  },
+  {
+    "method": "limma",
+    "panel_size": 5,
+    "complete": true,
+    "folds": [
+      {
+        "fold": 0,
+        "status": "ok",
+        "C": 1.0,
+        "inner_auroc": 0.9855769230769231,
+        "n_genes": 5,
+        "participant": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 0.6,
+          "threshold": 0.5,
+          "n": 8,
+          "positive": 3
+        },
+        "sample": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 0.6,
+          "threshold": 0.5,
+          "n": 8,
+          "positive": 3
+        }
+      },
+      {
+        "fold": 1,
+        "status": "ok",
+        "C": 100.0,
+        "inner_auroc": 0.946078431372549,
+        "n_genes": 5,
+        "participant": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 8,
+          "positive": 4
+        },
+        "sample": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 8,
+          "positive": 4
+        }
+      },
+      {
+        "fold": 2,
+        "status": "ok",
+        "C": 0.1,
+        "inner_auroc": 1.0,
+        "n_genes": 5,
+        "participant": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 0.6666666666666666,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 7,
+          "positive": 3
+        },
+        "sample": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 0.6666666666666666,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 7,
+          "positive": 3
+        }
+      },
+      {
+        "fold": 3,
+        "status": "ok",
+        "C": 1.0,
+        "inner_auroc": 0.9502262443438914,
+        "n_genes": 5,
+        "participant": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 7,
+          "positive": 3
+        },
+        "sample": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 7,
+          "positive": 3
+        }
+      },
+      {
+        "fold": 4,
+        "status": "ok",
+        "C": 0.01,
+        "inner_auroc": 0.9547511312217194,
+        "n_genes": 5,
+        "participant": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 0.6666666666666666,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 7,
+          "positive": 3
+        },
+        "sample": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 0.6666666666666666,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 7,
+          "positive": 3
+        }
+      }
+    ],
+    "completed_folds": 5,
+    "pooled_participant": {
+      "auroc": 0.9613095238095238,
+      "auprc_ap": 0.9533087929227635,
+      "sensitivity": 0.875,
+      "specificity": 0.9047619047619048,
+      "threshold": 0.5,
+      "n": 37,
+      "positive": 16
+    },
+    "pooled_sample": {
+      "auroc": 0.9613095238095238,
+      "auprc_ap": 0.9533087929227635,
+      "sensitivity": 0.875,
+      "specificity": 0.9047619047619048,
+      "threshold": 0.5,
+      "n": 37,
+      "positive": 16
+    },
+    "mean_fold_auroc": 1.0,
+    "sd_fold_auroc": 0.0,
+    "mean_pairwise_jaccard": 0.13055555555555556,
+    "cohort": "brazil",
+    "ranking_runtime_s": 3.277
+  },
+  {
+    "method": "limma",
+    "panel_size": 10,
+    "complete": true,
+    "folds": [
+      {
+        "fold": 0,
+        "status": "ok",
+        "C": 1.0,
+        "inner_auroc": 0.9615384615384616,
+        "n_genes": 10,
+        "participant": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 0.6,
+          "threshold": 0.5,
+          "n": 8,
+          "positive": 3
+        },
+        "sample": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 0.6,
+          "threshold": 0.5,
+          "n": 8,
+          "positive": 3
+        }
+      },
+      {
+        "fold": 1,
+        "status": "ok",
+        "C": 0.01,
+        "inner_auroc": 0.9656862745098038,
+        "n_genes": 10,
+        "participant": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 0.75,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 8,
+          "positive": 4
+        },
+        "sample": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 0.75,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 8,
+          "positive": 4
+        }
+      },
+      {
+        "fold": 2,
+        "status": "ok",
+        "C": 0.01,
+        "inner_auroc": 1.0,
+        "n_genes": 10,
+        "participant": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 0.6666666666666666,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 7,
+          "positive": 3
+        },
+        "sample": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 0.6666666666666666,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 7,
+          "positive": 3
+        }
+      },
+      {
+        "fold": 3,
+        "status": "ok",
+        "C": 1.0,
+        "inner_auroc": 0.9502262443438914,
+        "n_genes": 10,
+        "participant": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 7,
+          "positive": 3
+        },
+        "sample": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 7,
+          "positive": 3
+        }
+      },
+      {
+        "fold": 4,
+        "status": "ok",
+        "C": 10.0,
+        "inner_auroc": 0.9728506787330317,
+        "n_genes": 10,
+        "participant": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 7,
+          "positive": 3
+        },
+        "sample": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 7,
+          "positive": 3
+        }
+      }
+    ],
+    "completed_folds": 5,
+    "pooled_participant": {
+      "auroc": 0.9553571428571428,
+      "auprc_ap": 0.9379325025464731,
+      "sensitivity": 0.875,
+      "specificity": 0.9047619047619048,
+      "threshold": 0.5,
+      "n": 37,
+      "positive": 16
+    },
+    "pooled_sample": {
+      "auroc": 0.9553571428571428,
+      "auprc_ap": 0.9379325025464731,
+      "sensitivity": 0.875,
+      "specificity": 0.9047619047619048,
+      "threshold": 0.5,
+      "n": 37,
+      "positive": 16
+    },
+    "mean_fold_auroc": 1.0,
+    "sd_fold_auroc": 0.0,
+    "mean_pairwise_jaccard": 0.18071895424836598,
+    "cohort": "brazil",
+    "ranking_runtime_s": 3.277
+  },
+  {
+    "method": "limma",
+    "panel_size": 20,
+    "complete": true,
+    "folds": [
+      {
+        "fold": 0,
+        "status": "ok",
+        "C": 1.0,
+        "inner_auroc": 0.9807692307692308,
+        "n_genes": 20,
+        "participant": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 0.6,
+          "threshold": 0.5,
+          "n": 8,
+          "positive": 3
+        },
+        "sample": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 0.6,
+          "threshold": 0.5,
+          "n": 8,
+          "positive": 3
+        }
+      },
+      {
+        "fold": 1,
+        "status": "ok",
+        "C": 100.0,
+        "inner_auroc": 0.9803921568627451,
+        "n_genes": 20,
+        "participant": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 8,
+          "positive": 4
+        },
+        "sample": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 8,
+          "positive": 4
+        }
+      },
+      {
+        "fold": 2,
+        "status": "ok",
+        "C": 0.01,
+        "inner_auroc": 1.0,
+        "n_genes": 20,
+        "participant": {
+          "auroc": 0.9166666666666666,
+          "auprc_ap": 0.9166666666666665,
+          "sensitivity": 0.6666666666666666,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 7,
+          "positive": 3
+        },
+        "sample": {
+          "auroc": 0.9166666666666666,
+          "auprc_ap": 0.9166666666666665,
+          "sensitivity": 0.6666666666666666,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 7,
+          "positive": 3
+        }
+      },
+      {
+        "fold": 3,
+        "status": "ok",
+        "C": 10.0,
+        "inner_auroc": 0.9547511312217195,
+        "n_genes": 20,
+        "participant": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 7,
+          "positive": 3
+        },
+        "sample": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 7,
+          "positive": 3
+        }
+      },
+      {
+        "fold": 4,
+        "status": "ok",
+        "C": 100.0,
+        "inner_auroc": 0.9864253393665159,
+        "n_genes": 20,
+        "participant": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 7,
+          "positive": 3
+        },
+        "sample": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 7,
+          "positive": 3
+        }
+      }
+    ],
+    "completed_folds": 5,
+    "pooled_participant": {
+      "auroc": 0.9791666666666666,
+      "auprc_ap": 0.9759803921568628,
+      "sensitivity": 0.9375,
+      "specificity": 0.9047619047619048,
+      "threshold": 0.5,
+      "n": 37,
+      "positive": 16
+    },
+    "pooled_sample": {
+      "auroc": 0.9791666666666666,
+      "auprc_ap": 0.9759803921568628,
+      "sensitivity": 0.9375,
+      "specificity": 0.9047619047619048,
+      "threshold": 0.5,
+      "n": 37,
+      "positive": 16
+    },
+    "mean_fold_auroc": 0.9833333333333332,
+    "sd_fold_auroc": 0.03726779962499651,
+    "mean_pairwise_jaccard": 0.1634663674986256,
+    "cohort": "brazil",
+    "ranking_runtime_s": 3.277
+  },
+  {
+    "method": "limma",
+    "panel_size": 50,
+    "complete": true,
+    "folds": [
+      {
+        "fold": 0,
+        "status": "ok",
+        "C": 0.1,
+        "inner_auroc": 0.9903846153846154,
+        "n_genes": 50,
+        "participant": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 0.6,
+          "threshold": 0.5,
+          "n": 8,
+          "positive": 3
+        },
+        "sample": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 0.6,
+          "threshold": 0.5,
+          "n": 8,
+          "positive": 3
+        }
+      },
+      {
+        "fold": 1,
+        "status": "ok",
+        "C": 1.0,
+        "inner_auroc": 0.9852941176470588,
+        "n_genes": 50,
+        "participant": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 8,
+          "positive": 4
+        },
+        "sample": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 8,
+          "positive": 4
+        }
+      },
+      {
+        "fold": 2,
+        "status": "ok",
+        "C": 0.01,
+        "inner_auroc": 1.0,
+        "n_genes": 50,
+        "participant": {
+          "auroc": 0.9166666666666666,
+          "auprc_ap": 0.9166666666666665,
+          "sensitivity": 0.6666666666666666,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 7,
+          "positive": 3
+        },
+        "sample": {
+          "auroc": 0.9166666666666666,
+          "auprc_ap": 0.9166666666666665,
+          "sensitivity": 0.6666666666666666,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 7,
+          "positive": 3
+        }
+      },
+      {
+        "fold": 3,
+        "status": "ok",
+        "C": 0.01,
+        "inner_auroc": 0.9457013574660633,
+        "n_genes": 50,
+        "participant": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 7,
+          "positive": 3
+        },
+        "sample": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 7,
+          "positive": 3
+        }
+      },
+      {
+        "fold": 4,
+        "status": "ok",
+        "C": 10.0,
+        "inner_auroc": 0.9773755656108597,
+        "n_genes": 50,
+        "participant": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 7,
+          "positive": 3
+        },
+        "sample": {
+          "auroc": 1.0,
+          "auprc_ap": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 1.0,
+          "threshold": 0.5,
+          "n": 7,
+          "positive": 3
+        }
+      }
+    ],
+    "completed_folds": 5,
+    "pooled_participant": {
+      "auroc": 0.9851190476190477,
+      "auprc_ap": 0.98359375,
+      "sensitivity": 0.9375,
+      "specificity": 0.9047619047619048,
+      "threshold": 0.5,
+      "n": 37,
+      "positive": 16
+    },
+    "pooled_sample": {
+      "auroc": 0.9851190476190477,
+      "auprc_ap": 0.98359375,
+      "sensitivity": 0.9375,
+      "specificity": 0.9047619047619048,
+      "threshold": 0.5,
+      "n": 37,
+      "positive": 16
+    },
+    "mean_fold_auroc": 0.9833333333333332,
+    "sd_fold_auroc": 0.03726779962499651,
+    "mean_pairwise_jaccard": 0.26249443513107973,
+    "cohort": "brazil",
+    "ranking_runtime_s": 3.277
+  }
+]
