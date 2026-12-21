@@ -42,7 +42,7 @@ Alternatively, see [the Colab runner](notebooks/01_Preprocessing.ipynb). Files d
 
 ## Reproduce the full benchmark
 
-From a fresh clone, create the Conda environment and install the pinned R source packages as above. The original all-Conda specification was unsatisfiable: `r-glmnet=5.2` was absent from the channel and available `bioconductor-limma` builds did not support R 4.6. The replacement uses Conda R 4.6.2 and source-installed glmnet 5.2, limma 4.0.1 and statmod 1.5.3. This is a verified clean Linux-64 installation; the exact version used in the earlier limma scoring notebook remains unconfirmed. See [reproduction record](manuscript/Clean_Conda_Reproduction.md).
+From a fresh clone, create the Conda environment and install the pinned R source packages as above. The original all-Conda specification was unsatisfiable: `r-glmnet=5.2` was absent from the channel and available `bioconductor-limma` builds did not support R 4.6. The replacement uses Conda R 4.6.2 and source-installed glmnet 5.2, limma 4.0.1 and statmod 1.5.3. This is a verified clean Linux-64 installation; the scoring-method contributor has confirmed that the earlier limma scoring run used R 4.6.2 and limma 4.0.1. See [reproduction record](manuscript/Clean_Conda_Reproduction.md).
 
 For an exact Linux-64 Conda package/build manifest and pinned pip dependency versions, alternatively use:
 
